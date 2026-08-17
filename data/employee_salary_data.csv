@@ -1,0 +1,1001 @@
+Employee_ID,Age,Gender,Education_Level,Job_Role,Years_of_Experience,Department,Location,Performance_Rating,Previous_Salary,Salary
+EMP0001,59,Female,Master's,Business Analyst,12,HR,Bangalore,2,744300,862500
+EMP0002,49,Male,Bachelor's,Database Administrator,6,Marketing,Delhi,4,499900,568900
+EMP0003,35,Male,PhD,Software Developer,11,Marketing,Delhi,1,781400,809000
+EMP0004,28,Male,Bachelor's,Web Developer,2,IT,Bangalore,3,468900,511400
+EMP0005,41,Male,Bachelor's,ML Engineer,8,Finance,Mumbai,4,855600,1032000
+EMP0006,59,Male,Master's,Database Administrator,1,IT,Delhi,5,622700,716800
+EMP0007,39,Male,Master's,HR Executive,8,Marketing,Pune,5,596200,631000
+EMP0008,43,Male,Bachelor's,Software Tester,11,Data Science,Pune,4,750000,760700
+EMP0009,31,Female,Diploma,Project Manager,1,Operations,Delhi,4,476900,451700
+EMP0010,31,Male,Bachelor's,Data Scientist,1,Data Science,Pune,2,607800,760300
+EMP0011,44,Female,Master's,Software Developer,12,IT,Bangalore,3,863500,913300
+EMP0012,56,Female,Diploma,Data Analyst,4,Operations,Hyderabad,3,367200,413900
+EMP0013,44,Male,Bachelor's,Database Administrator,9,Marketing,Hyderabad,3,545800,624500
+EMP0014,23,Female,Bachelor's,Project Manager,1,Data Science,Nashik,3,455500,453800
+EMP0015,42,Male,Bachelor's,Data Analyst,10,Marketing,Chennai,3,497500,548400
+EMP0016,22,Female,Bachelor's,Software Developer,0,Operations,Chennai,2,379200,457500
+EMP0017,44,Male,Master's,ML Engineer,1,Operations,Hyderabad,4,688500,636700
+EMP0018,50,Male,Diploma,ML Engineer,4,Data Science,Nagpur,2,525400,583900
+EMP0019,58,Male,Diploma,Business Analyst,29,Marketing,Bangalore,3,1131100,1147300
+EMP0020,22,Other,Diploma,Software Developer,0,HR,Pune,3,337100,381300
+EMP0021,41,Male,Master's,Software Developer,5,Marketing,Delhi,4,607100,546100
+EMP0022,53,Female,Bachelor's,Data Analyst,2,Operations,Hyderabad,4,426800,450900
+EMP0023,32,Male,Bachelor's,Project Manager,2,Marketing,Bangalore,4,597500,616400
+EMP0024,42,Female,Master's,Web Developer,20,IT,Hyderabad,2,935900,1048900
+EMP0025,45,Male,Master's,Data Analyst,5,HR,Mumbai,3,545800,599200
+EMP0026,47,Female,Master's,Data Scientist,10,Finance,Pune,2,934900,1066300
+EMP0027,48,Male,Master's,ML Engineer,27,IT,Mumbai,3,2060800,2370100
+EMP0028,36,Male,Bachelor's,ML Engineer,9,Finance,Pune,3,794800,850200
+EMP0029,35,Male,Master's,Business Analyst,0,Data Science,Bangalore,1,569300,626100
+EMP0030,23,Male,Bachelor's,Data Scientist,1,Finance,Nashik,3,437800,454200
+EMP0031,57,Female,Master's,ML Engineer,11,Marketing,Hyderabad,5,1024600,989400
+EMP0032,27,Male,Master's,Data Analyst,0,Finance,Hyderabad,5,502500,521300
+EMP0033,41,Female,Master's,Data Scientist,3,Operations,Nagpur,3,530600,572000
+EMP0034,29,Male,Bachelor's,Data Analyst,1,IT,Delhi,1,409800,479100
+EMP0035,59,Male,Diploma,Web Developer,10,IT,Mumbai,2,496600,581100
+EMP0036,38,Male,Bachelor's,Web Developer,6,Finance,Hyderabad,3,491500,615400
+EMP0037,24,Male,PhD,ML Engineer,1,IT,Bangalore,5,994000,1084200
+EMP0038,45,Female,Master's,ML Engineer,17,Operations,Nashik,2,817800,874000
+EMP0039,34,Male,12th,Project Manager,4,IT,Delhi,4,573500,710600
+EMP0040,29,Male,Diploma,Web Developer,3,Finance,Bangalore,2,377600,390200
+EMP0041,46,Female,Diploma,Database Administrator,7,HR,Mumbai,5,517900,611600
+EMP0042,22,Female,Master's,Database Administrator,1,HR,Nagpur,3,341300,354700
+EMP0043,40,Male,Master's,Business Analyst,13,Data Science,Hyderabad,4,885700,929400
+EMP0044,48,Male,Diploma,Web Developer,11,IT,Bangalore,3,576800,610300
+EMP0045,27,Female,Bachelor's,Data Analyst,5,Finance,Delhi,4,466100,500600
+EMP0046,28,Male,Master's,Data Analyst,4,IT,Pune,2,531300,589900
+EMP0047,55,Male,Master's,HR Executive,29,Marketing,Nashik,2,852200,931000
+EMP0048,34,Male,Bachelor's,Data Scientist,1,Operations,Delhi,5,617800,642100
+EMP0049,37,Female,Bachelor's,Software Tester,10,IT,Bangalore,5,720600,819900
+EMP0050,56,Female,Bachelor's,Database Administrator,29,IT,Nashik,4,1173500,1512400
+EMP0051,24,Male,Bachelor's,ML Engineer,3,HR,Hyderabad,4,622900,658100
+EMP0052,22,Male,Bachelor's,Business Analyst,1,Operations,Pune,4,373100,380900
+EMP0053,26,Male,Bachelor's,Software Tester,0,Finance,Nagpur,2,288000,304500
+EMP0054,24,Female,Master's,Software Developer,2,IT,Delhi,3,639800,732000
+EMP0055,49,Male,Bachelor's,Business Analyst,8,HR,Nagpur,3,422100,441300
+EMP0056,38,Male,Master's,Software Developer,7,Data Science,Pune,4,852700,953100
+EMP0057,46,Female,Diploma,Web Developer,24,Operations,Nashik,3,575800,578600
+EMP0058,54,Male,Bachelor's,Software Developer,18,HR,Hyderabad,2,777500,907300
+EMP0059,30,Female,12th,Software Developer,4,HR,Bangalore,3,440500,469400
+EMP0060,56,Male,Diploma,Project Manager,10,HR,Pune,4,626900,707000
+EMP0061,34,Male,Master's,Project Manager,7,IT,Mumbai,3,797800,843000
+EMP0062,51,Male,PhD,Project Manager,18,IT,Nashik,2,1015000,1209600
+EMP0063,35,Female,12th,Web Developer,6,Data Science,Nagpur,2,320100,325600
+EMP0064,28,Female,Bachelor's,Software Tester,2,Marketing,Delhi,3,360500,406700
+EMP0065,34,Female,Master's,Business Analyst,7,Marketing,Pune,3,551100,593200
+EMP0066,43,Male,Diploma,Business Analyst,18,Marketing,Nagpur,4,599700,666600
+EMP0067,41,Female,Bachelor's,ML Engineer,17,Operations,Nashik,4,750500,795200
+EMP0068,36,Male,Master's,Project Manager,9,Operations,Nagpur,4,617300,638300
+EMP0069,38,Male,Bachelor's,Web Developer,6,Data Science,Pune,3,574300,628900
+EMP0070,44,Female,Diploma,ML Engineer,8,Operations,Nashik,4,498600,515800
+EMP0071,46,Male,Bachelor's,Data Scientist,0,Marketing,Mumbai,3,578000,632800
+EMP0072,45,Male,Master's,ML Engineer,18,Marketing,Pune,3,1169200,1298200
+EMP0073,49,Male,Bachelor's,Software Tester,4,HR,Bangalore,4,465400,523600
+EMP0074,35,Male,12th,Database Administrator,2,Operations,Chennai,2,275900,299600
+EMP0075,21,Male,Master's,Software Developer,0,IT,Hyderabad,2,517100,545000
+EMP0076,45,Female,12th,Project Manager,0,IT,Pune,4,462200,441400
+EMP0077,27,Male,Master's,Database Administrator,6,HR,Nashik,3,444900,478300
+EMP0078,29,Female,Diploma,ML Engineer,6,HR,Delhi,4,634500,768800
+EMP0079,44,Female,PhD,Web Developer,6,HR,Hyderabad,1,522200,510500
+EMP0080,21,Male,Bachelor's,Software Developer,0,IT,Pune,4,436000,491400
+EMP0081,28,Male,Bachelor's,Business Analyst,1,Marketing,Mumbai,3,420200,455200
+EMP0082,44,Male,Diploma,Data Analyst,11,HR,Delhi,2,455200,452900
+EMP0083,31,Female,Bachelor's,Software Developer,7,Data Science,Mumbai,4,780800,894300
+EMP0084,37,Male,Master's,Software Tester,4,HR,Bangalore,3,479700,504300
+EMP0085,28,Female,PhD,Software Tester,1,Finance,Delhi,3,549500,634700
+EMP0086,55,Male,Bachelor's,ML Engineer,27,HR,Nagpur,2,1132400,1298900
+EMP0087,55,Female,Bachelor's,Data Scientist,4,IT,Chennai,2,615700,706800
+EMP0088,53,Male,Master's,Software Tester,25,Operations,Delhi,3,1125300,1163500
+EMP0089,25,Male,Master's,Software Tester,4,HR,Hyderabad,2,451700,460900
+EMP0090,59,Female,Bachelor's,Web Developer,21,Operations,Delhi,5,936300,1069300
+EMP0091,48,Female,Bachelor's,ML Engineer,14,Finance,Nashik,1,662500,691100
+EMP0092,27,Male,Bachelor's,Software Developer,4,Data Science,Chennai,3,530300,511700
+EMP0093,29,Female,Bachelor's,Data Scientist,0,Operations,Nashik,2,382400,375600
+EMP0094,28,Male,12th,Database Administrator,2,Marketing,Nagpur,3,276500,305100
+EMP0095,32,Female,Bachelor's,Data Analyst,6,HR,Delhi,5,508700,522700
+EMP0096,54,Female,Bachelor's,Project Manager,32,Finance,Mumbai,2,1741200,1882900
+EMP0097,53,Male,Master's,Business Analyst,17,Finance,Mumbai,5,1088400,1192700
+EMP0098,43,Male,12th,Software Tester,17,Operations,Pune,3,463600,562800
+EMP0099,44,Male,Bachelor's,ML Engineer,20,Data Science,Bangalore,4,1567500,1647300
+EMP0100,57,Male,Bachelor's,Project Manager,29,IT,Hyderabad,3,1642900,1948400
+EMP0101,55,Female,Bachelor's,Business Analyst,25,HR,Chennai,4,950000,976300
+EMP0102,42,Male,12th,Business Analyst,15,Finance,Bangalore,3,637400,630800
+EMP0103,47,Male,Bachelor's,Database Administrator,12,Data Science,Delhi,3,670300,799900
+EMP0104,55,Female,Bachelor's,Database Administrator,32,Marketing,Bangalore,2,1472300,1682000
+EMP0105,21,Other,Bachelor's,Database Administrator,0,Finance,Pune,2,361600,377100
+EMP0106,55,Male,Bachelor's,HR Executive,25,Data Science,Bangalore,5,1310000,1380700
+EMP0107,57,Male,Bachelor's,HR Executive,0,IT,Chennai,3,352100,395000
+EMP0108,34,Male,Master's,Business Analyst,0,IT,Nagpur,3,400900,427400
+EMP0109,23,Male,Bachelor's,Database Administrator,1,Finance,Pune,4,432700,435400
+EMP0110,21,Female,Master's,Web Developer,0,Finance,Nagpur,3,365200,400500
+EMP0111,25,Male,Bachelor's,Software Tester,1,Operations,Delhi,5,413000,432100
+EMP0112,46,Female,12th,Project Manager,16,HR,Pune,4,764300,777900
+EMP0113,34,Male,12th,Project Manager,5,Data Science,Delhi,3,619900,671100
+EMP0114,59,Female,Bachelor's,HR Executive,35,Finance,Delhi,4,1539200,1805400
+EMP0115,47,Female,Master's,Business Analyst,9,HR,Bangalore,1,606200,611100
+EMP0116,29,Female,Master's,ML Engineer,7,Operations,Nagpur,3,604800,680100
+EMP0117,35,Male,Master's,Software Developer,1,HR,Delhi,3,487500,577200
+EMP0118,35,Male,Bachelor's,Software Developer,10,Finance,Nagpur,3,528500,599400
+EMP0119,46,Male,Bachelor's,HR Executive,8,IT,Nagpur,4,414700,450700
+EMP0120,33,Female,Diploma,ML Engineer,7,Data Science,Pune,5,820600,906000
+EMP0121,52,Female,Bachelor's,HR Executive,27,Data Science,Nashik,3,760900,737500
+EMP0122,59,Female,Bachelor's,Software Developer,9,IT,Bangalore,3,724600,852700
+EMP0123,52,Female,12th,ML Engineer,16,Finance,Delhi,5,1082100,1316800
+EMP0124,24,Female,Diploma,Database Administrator,2,Data Science,Nagpur,3,317000,379300
+EMP0125,50,Male,Bachelor's,Business Analyst,29,Finance,Hyderabad,3,1197600,1346500
+EMP0126,57,Female,Master's,Project Manager,28,Operations,Nashik,3,1202700,1424500
+EMP0127,43,Male,PhD,Web Developer,5,Finance,Delhi,5,673500,741500
+EMP0128,59,Male,Master's,Data Scientist,13,HR,Hyderabad,3,909800,965800
+EMP0129,35,Male,Bachelor's,Business Analyst,5,IT,Bangalore,4,663100,732900
+EMP0130,49,Male,Bachelor's,Database Administrator,21,Finance,Bangalore,4,1131900,1187000
+EMP0131,56,Male,Bachelor's,Software Developer,5,Operations,Nagpur,3,399700,439300
+EMP0132,33,Female,Master's,Database Administrator,9,Marketing,Nagpur,3,490900,443700
+EMP0133,52,Male,Diploma,HR Executive,6,IT,Chennai,4,371000,374100
+EMP0134,27,Female,Bachelor's,ML Engineer,3,Data Science,Chennai,3,702700,819000
+EMP0135,42,Male,Master's,Project Manager,2,HR,Delhi,4,602600,697200
+EMP0136,48,Male,Bachelor's,Software Tester,13,Data Science,Pune,5,782300,880700
+EMP0137,22,Male,Bachelor's,HR Executive,1,Operations,Nashik,4,273400,248300
+EMP0138,26,Male,Bachelor's,Business Analyst,2,Operations,Delhi,4,422400,436100
+EMP0139,48,Female,Diploma,HR Executive,22,Data Science,Nashik,4,617100,693900
+EMP0140,48,Male,Bachelor's,Business Analyst,15,IT,Nagpur,4,680400,731400
+EMP0141,40,Female,Bachelor's,Software Tester,6,Data Science,Bangalore,3,595800,644200
+EMP0142,50,Male,12th,Data Analyst,7,Finance,Nagpur,2,328200,380900
+EMP0143,31,Female,12th,Project Manager,1,Data Science,Bangalore,3,594400,704400
+EMP0144,48,Female,Master's,Web Developer,24,HR,Chennai,4,968900,1059000
+EMP0145,45,Female,Bachelor's,Web Developer,12,HR,Delhi,3,579600,579800
+EMP0146,59,Male,Bachelor's,Data Scientist,20,Marketing,Chennai,4,1197100,1273400
+EMP0147,53,Male,Bachelor's,Database Administrator,9,HR,Bangalore,3,652100,626900
+EMP0148,21,Male,Master's,Data Analyst,0,Data Science,Nagpur,4,428300,515400
+EMP0149,47,Female,Bachelor's,Web Developer,20,HR,Chennai,2,725900,729800
+EMP0150,33,Male,Bachelor's,HR Executive,6,IT,Mumbai,4,514900,534900
+EMP0151,23,Male,Master's,Database Administrator,2,HR,Nashik,3,373700,411700
+EMP0152,59,Female,Master's,Data Analyst,8,Finance,Hyderabad,3,599300,676300
+EMP0153,26,Male,Diploma,ML Engineer,3,IT,Bangalore,3,691600,777200
+EMP0154,28,Female,Master's,ML Engineer,1,Marketing,Bangalore,4,734100,854500
+EMP0155,47,Male,Bachelor's,Database Administrator,24,Finance,Mumbai,3,1126800,1276200
+EMP0156,29,Male,Bachelor's,Business Analyst,1,Data Science,Delhi,3,502200,518000
+EMP0157,57,Female,Diploma,Business Analyst,33,Data Science,Delhi,5,1641200,1673400
+EMP0158,53,Male,12th,HR Executive,2,Data Science,Delhi,4,338600,376900
+EMP0159,44,Female,Master's,Data Analyst,9,Finance,Hyderabad,5,734100,755100
+EMP0160,35,Male,Bachelor's,Data Analyst,7,Finance,Pune,3,550300,610200
+EMP0161,52,Male,Bachelor's,Database Administrator,26,Finance,Mumbai,3,1222800,1464500
+EMP0162,52,Female,Master's,Software Developer,5,IT,Hyderabad,4,727100,858600
+EMP0163,44,Female,Master's,ML Engineer,22,Operations,Chennai,3,1324100,1449500
+EMP0164,32,Female,Diploma,Data Analyst,0,IT,Mumbai,4,425100,431400
+EMP0165,59,Male,Bachelor's,Database Administrator,18,Data Science,Bangalore,3,1014200,1115900
+EMP0166,22,Female,Diploma,Software Tester,0,Operations,Nashik,3,219700,260900
+EMP0167,23,Male,Master's,Data Scientist,1,HR,Mumbai,2,573700,641600
+EMP0168,57,Male,Bachelor's,Software Tester,8,Data Science,Pune,3,595700,675000
+EMP0169,37,Female,PhD,Project Manager,11,Marketing,Nagpur,1,701200,757000
+EMP0170,22,Male,12th,HR Executive,0,IT,Chennai,1,247200,271200
+EMP0171,22,Female,12th,Data Analyst,0,Finance,Hyderabad,5,330900,356000
+EMP0172,48,Male,Bachelor's,Project Manager,10,IT,Chennai,3,780700,834000
+EMP0173,43,Male,Bachelor's,Web Developer,3,Finance,Chennai,4,469300,486700
+EMP0174,57,Male,Diploma,Project Manager,4,Operations,Mumbai,4,610200,689500
+EMP0175,52,Female,Master's,Database Administrator,0,Marketing,Mumbai,3,529200,599800
+EMP0176,53,Female,Diploma,Data Analyst,26,Operations,Pune,2,777700,935300
+EMP0177,21,Female,Bachelor's,Data Scientist,0,Marketing,Nashik,4,433600,487800
+EMP0178,39,Female,Master's,Database Administrator,17,IT,Mumbai,4,1229400,1301700
+EMP0179,22,Female,Bachelor's,Database Administrator,1,Finance,Mumbai,4,483200,564900
+EMP0180,46,Female,Master's,HR Executive,12,Operations,Nashik,4,415600,486100
+EMP0181,52,Male,12th,HR Executive,8,Marketing,Pune,5,395400,446000
+EMP0182,26,Male,Bachelor's,ML Engineer,1,Data Science,Hyderabad,3,732800,867800
+EMP0183,52,Male,12th,ML Engineer,4,Data Science,Chennai,3,566600,597800
+EMP0184,24,Other,12th,Business Analyst,0,Operations,Hyderabad,4,332700,361000
+EMP0185,31,Female,Master's,Software Developer,7,Finance,Mumbai,2,667800,743700
+EMP0186,37,Male,Diploma,Data Analyst,2,Operations,Nashik,4,272000,266100
+EMP0187,58,Female,Bachelor's,Data Analyst,21,IT,Mumbai,2,1028600,1128200
+EMP0188,44,Female,Bachelor's,Project Manager,3,Marketing,Delhi,3,518600,616300
+EMP0189,25,Male,Bachelor's,Data Analyst,2,IT,Nagpur,4,395000,487900
+EMP0190,54,Female,Master's,Data Analyst,28,Data Science,Hyderabad,3,1488200,1685600
+EMP0191,26,Female,12th,Software Developer,2,Marketing,Delhi,3,359000,407400
+EMP0192,42,Male,Bachelor's,Web Developer,15,Operations,Bangalore,3,670700,723900
+EMP0193,31,Female,PhD,ML Engineer,5,IT,Nagpur,4,738600,769900
+EMP0194,36,Male,Bachelor's,ML Engineer,14,HR,Mumbai,3,1007600,1071000
+EMP0195,53,Female,Master's,Data Scientist,30,Finance,Pune,4,1969000,2069200
+EMP0196,29,Other,12th,Data Analyst,8,Finance,Hyderabad,2,413700,429000
+EMP0197,26,Female,Bachelor's,Software Developer,2,HR,Bangalore,4,515000,592700
+EMP0198,36,Male,Bachelor's,ML Engineer,15,Data Science,Nagpur,4,958300,1043100
+EMP0199,49,Female,Master's,Software Developer,9,Marketing,Hyderabad,2,652000,712300
+EMP0200,23,Female,PhD,Software Tester,0,Finance,Nashik,3,397200,414900
+EMP0201,40,Male,Bachelor's,Web Developer,18,HR,Pune,2,719900,791400
+EMP0202,56,Female,Bachelor's,Data Analyst,1,Operations,Nagpur,4,302100,380900
+EMP0203,39,Male,Diploma,Data Scientist,1,HR,Nashik,3,318000,340800
+EMP0204,46,Female,Bachelor's,Project Manager,5,Data Science,Delhi,4,814000,888700
+EMP0205,23,Male,Bachelor's,ML Engineer,2,Data Science,Mumbai,2,731900,851400
+EMP0206,39,Male,PhD,Software Tester,18,IT,Nashik,3,861400,917500
+EMP0207,40,Male,Bachelor's,Software Developer,7,Finance,Nagpur,1,403700,427500
+EMP0208,52,Female,Bachelor's,HR Executive,25,IT,Chennai,3,899400,1067400
+EMP0209,27,Male,Diploma,Database Administrator,4,HR,Nagpur,3,313300,308600
+EMP0210,53,Female,Diploma,Data Analyst,2,Marketing,Chennai,4,341500,347800
+EMP0211,59,Male,Diploma,Data Analyst,13,Marketing,Delhi,4,540200,578200
+EMP0212,38,Male,Bachelor's,Software Tester,15,Data Science,Mumbai,3,815800,893900
+EMP0213,21,Male,Master's,Software Developer,0,Marketing,Chennai,5,495500,547500
+EMP0214,31,Female,Bachelor's,Business Analyst,0,Marketing,Chennai,4,399700,480000
+EMP0215,48,Male,Bachelor's,Data Analyst,20,Marketing,Nashik,5,647900,735300
+EMP0216,45,Female,Diploma,Business Analyst,2,HR,Nashik,3,241000,282000
+EMP0217,43,Female,Master's,HR Executive,21,Marketing,Mumbai,3,973800,1076800
+EMP0218,51,Female,Master's,Software Tester,25,Operations,Nashik,2,772700,775500
+EMP0219,50,Male,12th,Software Developer,17,Marketing,Hyderabad,4,624700,687100
+EMP0220,55,Male,Master's,Software Developer,8,Marketing,Mumbai,2,666400,673100
+EMP0221,27,Female,Bachelor's,Web Developer,5,IT,Pune,3,498100,503200
+EMP0222,36,Male,12th,Database Administrator,6,HR,Chennai,3,363900,405300
+EMP0223,46,Female,Bachelor's,ML Engineer,20,Data Science,Nagpur,3,1099800,1249500
+EMP0224,22,Male,Bachelor's,ML Engineer,0,IT,Pune,4,615700,660800
+EMP0225,21,Female,Diploma,Project Manager,0,Finance,Chennai,2,386400,506400
+EMP0226,32,Female,Master's,Data Scientist,0,HR,Hyderabad,3,569100,577800
+EMP0227,25,Other,Master's,Software Tester,4,Operations,Chennai,4,433700,503500
+EMP0228,57,Male,Bachelor's,HR Executive,26,HR,Chennai,5,902800,1020800
+EMP0229,52,Female,Bachelor's,Software Developer,9,Finance,Chennai,4,657900,670400
+EMP0230,29,Male,Bachelor's,Database Administrator,5,Finance,Delhi,5,571600,662600
+EMP0231,55,Male,Bachelor's,Business Analyst,27,Finance,Hyderabad,4,1424200,1313500
+EMP0232,39,Female,Bachelor's,Software Tester,12,Data Science,Bangalore,3,700300,666800
+EMP0233,36,Female,12th,Project Manager,0,Marketing,Bangalore,2,434600,470400
+EMP0234,23,Other,Bachelor's,Software Tester,2,HR,Bangalore,4,488700,513300
+EMP0235,40,Female,Master's,Project Manager,7,Marketing,Mumbai,4,834900,952700
+EMP0236,44,Male,Bachelor's,Software Developer,19,Marketing,Nashik,4,755400,836300
+EMP0237,53,Male,12th,Data Scientist,2,Operations,Hyderabad,3,456900,435200
+EMP0238,44,Female,Master's,Project Manager,11,Finance,Pune,3,925800,1066200
+EMP0239,31,Male,Diploma,Software Developer,6,Data Science,Delhi,3,554200,595400
+EMP0240,28,Male,Bachelor's,Software Developer,3,Operations,Pune,3,395100,456100
+EMP0241,56,Male,Diploma,Data Scientist,1,IT,Pune,2,492500,499200
+EMP0242,58,Male,Bachelor's,ML Engineer,21,Data Science,Pune,4,1531000,1740400
+EMP0243,40,Male,Master's,Software Tester,4,Marketing,Delhi,2,454900,513200
+EMP0244,55,Male,Bachelor's,Data Analyst,8,Data Science,Bangalore,2,640600,642500
+EMP0245,45,Male,Diploma,Data Analyst,20,Finance,Pune,3,665800,715500
+EMP0246,55,Male,Master's,Business Analyst,10,IT,Delhi,4,749000,830300
+EMP0247,45,Other,Master's,Business Analyst,4,Finance,Delhi,3,587400,708600
+EMP0248,49,Male,Master's,Data Analyst,2,IT,Nashik,3,373900,402900
+EMP0249,38,Male,Diploma,HR Executive,16,Operations,Delhi,3,477000,580600
+EMP0250,38,Female,Bachelor's,Data Analyst,1,Marketing,Bangalore,3,452000,480300
+EMP0251,22,Male,PhD,Business Analyst,1,IT,Pune,5,594300,650700
+EMP0252,55,Female,Master's,Database Administrator,30,IT,Delhi,5,1880200,1954400
+EMP0253,36,Female,12th,Business Analyst,0,IT,Mumbai,3,350000,418100
+EMP0254,56,Male,12th,HR Executive,29,Data Science,Delhi,3,854900,878100
+EMP0255,53,Male,Bachelor's,Software Tester,27,Operations,Nagpur,4,861000,888800
+EMP0256,24,Female,Master's,Data Analyst,3,Data Science,Nagpur,1,416300,397200
+EMP0257,53,Female,Bachelor's,Data Scientist,30,Marketing,Nagpur,3,1314700,1428800
+EMP0258,34,Male,Bachelor's,Database Administrator,10,IT,Delhi,3,646600,703600
+EMP0259,41,Female,Diploma,Software Developer,1,Operations,Bangalore,5,427800,514700
+EMP0260,40,Male,Bachelor's,HR Executive,7,Operations,Pune,1,338600,386200
+EMP0261,28,Other,Master's,Business Analyst,0,HR,Hyderabad,3,431300,443000
+EMP0262,27,Male,Bachelor's,Data Scientist,2,Marketing,Hyderabad,4,609400,630600
+EMP0263,23,Female,Master's,Project Manager,2,Operations,Hyderabad,3,542800,567000
+EMP0264,37,Female,PhD,ML Engineer,1,IT,Bangalore,2,736300,822700
+EMP0265,53,Female,Diploma,Data Analyst,20,IT,Nashik,5,612900,609100
+EMP0266,32,Male,Bachelor's,ML Engineer,9,Operations,Chennai,3,722500,851500
+EMP0267,42,Male,Bachelor's,HR Executive,4,Data Science,Mumbai,4,549800,560900
+EMP0268,42,Male,Master's,Project Manager,19,Marketing,Mumbai,3,1251700,1453500
+EMP0269,50,Male,Bachelor's,Project Manager,12,IT,Nagpur,3,762300,799700
+EMP0270,58,Male,Bachelor's,Project Manager,20,Operations,Nagpur,3,821300,947200
+EMP0271,58,Female,Master's,Software Developer,28,IT,Delhi,2,1544600,1586600
+EMP0272,28,Male,Bachelor's,HR Executive,3,Operations,Hyderabad,2,370500,382700
+EMP0273,47,Male,Master's,Software Tester,5,Marketing,Delhi,4,543100,631400
+EMP0274,47,Female,Bachelor's,ML Engineer,19,Operations,Chennai,3,1033600,1060000
+EMP0275,54,Female,Diploma,Software Tester,24,HR,Hyderabad,2,734800,787000
+EMP0276,41,Female,Bachelor's,Data Scientist,1,Operations,Nagpur,3,424800,438200
+EMP0277,50,Other,Master's,Web Developer,24,Operations,Pune,4,1085200,1162900
+EMP0278,53,Male,Bachelor's,Database Administrator,31,Marketing,Nashik,2,890500,938000
+EMP0279,48,Male,Master's,Database Administrator,25,Operations,Delhi,3,1231600,1319200
+EMP0280,53,Female,Master's,Software Tester,5,Marketing,Nashik,2,346900,372800
+EMP0281,25,Female,Bachelor's,Web Developer,0,HR,Nashik,1,233400,248600
+EMP0282,39,Male,PhD,Web Developer,2,Marketing,Nashik,2,426900,475700
+EMP0283,24,Female,Diploma,Data Analyst,0,IT,Nagpur,4,317600,388600
+EMP0284,55,Male,Diploma,Data Scientist,0,Marketing,Mumbai,2,441400,488900
+EMP0285,37,Male,Diploma,HR Executive,4,HR,Nagpur,1,215400,231200
+EMP0286,48,Male,Master's,Web Developer,12,Finance,Nashik,3,556900,660100
+EMP0287,50,Female,Bachelor's,Business Analyst,18,Operations,Nagpur,4,600200,586500
+EMP0288,49,Female,Diploma,Database Administrator,11,Marketing,Nashik,3,411000,439100
+EMP0289,26,Male,Bachelor's,Business Analyst,0,Operations,Bangalore,3,436300,473400
+EMP0290,55,Female,Bachelor's,Data Scientist,34,Data Science,Hyderabad,1,2132900,2466800
+EMP0291,57,Male,12th,Web Developer,11,IT,Mumbai,3,569700,601600
+EMP0292,44,Male,Master's,ML Engineer,4,IT,Bangalore,3,869400,879700
+EMP0293,49,Female,Master's,Database Administrator,1,Data Science,Pune,3,583200,682100
+EMP0294,51,Female,Bachelor's,Data Analyst,21,Data Science,Nagpur,3,833600,884400
+EMP0295,55,Female,PhD,Data Analyst,12,Marketing,Pune,3,803700,867300
+EMP0296,53,Female,Bachelor's,Project Manager,2,Data Science,Delhi,2,641800,648600
+EMP0297,41,Female,PhD,Software Developer,20,Finance,Nagpur,3,1043100,1085500
+EMP0298,52,Female,Bachelor's,Web Developer,19,Operations,Chennai,2,673200,774100
+EMP0299,43,Male,Bachelor's,Data Scientist,4,Operations,Chennai,4,586000,614200
+EMP0300,53,Male,Diploma,Database Administrator,23,HR,Hyderabad,5,968400,1030900
+EMP0301,23,Male,Master's,Software Developer,1,Data Science,Bangalore,5,766600,913100
+EMP0302,38,Male,Bachelor's,Data Scientist,0,Data Science,Hyderabad,4,626900,716300
+EMP0303,45,Female,Diploma,Software Tester,7,Finance,Delhi,4,441100,511600
+EMP0304,51,Male,12th,Web Developer,23,IT,Nashik,4,629400,634100
+EMP0305,23,Male,Bachelor's,HR Executive,1,IT,Hyderabad,3,367100,367900
+EMP0306,44,Male,Bachelor's,HR Executive,19,Operations,Hyderabad,4,700200,790200
+EMP0307,52,Female,Master's,Web Developer,27,Operations,Chennai,3,1013300,1101900
+EMP0308,42,Male,Master's,Project Manager,15,Marketing,Nashik,3,759300,885700
+EMP0309,43,Female,12th,Project Manager,17,Finance,Chennai,4,794800,901500
+EMP0310,22,Male,Master's,HR Executive,1,HR,Nagpur,3,336800,388100
+EMP0311,47,Male,Diploma,ML Engineer,11,HR,Nashik,3,568100,634000
+EMP0312,22,Female,Master's,Database Administrator,0,Finance,Bangalore,5,669200,712500
+EMP0313,46,Female,Master's,HR Executive,12,HR,Hyderabad,2,561300,613500
+EMP0314,37,Male,Bachelor's,ML Engineer,9,IT,Chennai,3,727100,767300
+EMP0315,53,Female,Master's,Software Developer,24,HR,Nashik,5,950200,1030600
+EMP0316,29,Female,Bachelor's,ML Engineer,7,HR,Delhi,4,672000,730100
+EMP0317,59,Male,Bachelor's,Software Developer,8,Finance,Delhi,3,601000,645800
+EMP0318,49,Female,Master's,Data Scientist,7,Finance,Hyderabad,3,837100,985000
+EMP0319,46,Female,Bachelor's,Business Analyst,17,HR,Bangalore,3,792000,991200
+EMP0320,55,Female,Bachelor's,Data Scientist,22,Data Science,Pune,4,1528700,1681000
+EMP0321,45,Female,Bachelor's,HR Executive,17,Finance,Chennai,3,568100,612500
+EMP0322,44,Female,Master's,Software Developer,12,Marketing,Bangalore,3,924300,1115400
+EMP0323,33,Female,Bachelor's,HR Executive,11,Marketing,Mumbai,2,544900,577700
+EMP0324,27,Female,Diploma,Web Developer,2,IT,Mumbai,1,358200,418900
+EMP0325,56,Female,Master's,Database Administrator,31,HR,Mumbai,5,1864400,2199100
+EMP0326,40,Female,Master's,Data Analyst,17,Data Science,Hyderabad,3,1037500,1203200
+EMP0327,21,Female,Diploma,HR Executive,0,IT,Delhi,4,314200,353200
+EMP0328,28,Female,Diploma,Database Administrator,6,HR,Nagpur,2,299900,345500
+EMP0329,36,Male,Diploma,ML Engineer,3,Finance,Chennai,4,566500,648600
+EMP0330,34,Female,Bachelor's,Data Scientist,0,Marketing,Delhi,5,587000,658100
+EMP0331,32,Female,Bachelor's,ML Engineer,4,Operations,Nagpur,3,458000,532200
+EMP0332,43,Male,Master's,Data Analyst,21,Data Science,Nagpur,2,844800,962600
+EMP0333,35,Female,Bachelor's,Software Developer,8,Operations,Delhi,3,575000,629000
+EMP0334,48,Male,Bachelor's,Web Developer,9,Marketing,Chennai,4,544300,577900
+EMP0335,54,Male,Bachelor's,Database Administrator,23,Operations,Hyderabad,3,895400,941600
+EMP0336,22,Female,Master's,Web Developer,1,Finance,Bangalore,4,549700,606100
+EMP0337,52,Male,Bachelor's,Business Analyst,16,HR,Nagpur,4,585900,632500
+EMP0338,43,Female,PhD,HR Executive,17,Finance,Pune,4,979800,1061800
+EMP0339,42,Female,Bachelor's,Software Developer,6,Operations,Delhi,4,602500,738800
+EMP0340,45,Male,Diploma,Business Analyst,3,Finance,Delhi,2,393900,430200
+EMP0341,42,Male,Bachelor's,Software Tester,4,Marketing,Mumbai,3,454700,449200
+EMP0342,42,Male,Bachelor's,HR Executive,15,Data Science,Bangalore,3,754900,866000
+EMP0343,26,Female,Bachelor's,ML Engineer,2,Finance,Mumbai,5,711300,700800
+EMP0344,35,Other,12th,Data Scientist,9,Marketing,Delhi,4,686000,708700
+EMP0345,57,Female,Diploma,Database Administrator,17,Data Science,Delhi,4,838700,963900
+EMP0346,53,Male,Master's,Data Analyst,28,HR,Nagpur,3,971200,979200
+EMP0347,28,Female,Diploma,Data Analyst,6,Operations,Bangalore,2,403400,483500
+EMP0348,25,Male,Master's,ML Engineer,4,HR,Nashik,4,530700,595000
+EMP0349,59,Female,Bachelor's,Project Manager,13,IT,Pune,3,877700,938500
+EMP0350,24,Male,Bachelor's,Data Analyst,2,Marketing,Chennai,3,408300,479800
+EMP0351,26,Female,Bachelor's,Database Administrator,0,Data Science,Nagpur,4,384800,425100
+EMP0352,52,Male,Bachelor's,ML Engineer,0,Finance,Delhi,1,572600,616800
+EMP0353,50,Female,Bachelor's,Software Developer,24,HR,Chennai,3,917100,893500
+EMP0354,55,Male,Diploma,Data Analyst,20,Data Science,Nagpur,3,716900,789000
+EMP0355,36,Female,12th,Web Developer,0,Marketing,Pune,2,224500,252900
+EMP0356,33,Female,Bachelor's,ML Engineer,6,IT,Delhi,5,849700,959000
+EMP0357,50,Male,Bachelor's,Database Administrator,24,HR,Pune,3,1010000,1226200
+EMP0358,39,Female,Master's,Web Developer,10,Operations,Chennai,2,598000,635800
+EMP0359,37,Female,Master's,HR Executive,16,Data Science,Nashik,3,657900,681900
+EMP0360,39,Male,Master's,HR Executive,13,Operations,Nagpur,4,540900,597500
+EMP0361,48,Male,Master's,Data Analyst,19,Data Science,Hyderabad,3,1036500,1116000
+EMP0362,46,Female,Bachelor's,Web Developer,18,Data Science,Nagpur,3,706400,806900
+EMP0363,57,Male,Bachelor's,Data Scientist,12,Marketing,Mumbai,1,744200,746700
+EMP0364,46,Female,Master's,HR Executive,17,Marketing,Bangalore,1,806400,914300
+EMP0365,43,Male,Bachelor's,Data Scientist,22,Marketing,Bangalore,3,1415700,1326900
+EMP0366,29,Female,Bachelor's,Software Developer,0,Finance,Mumbai,4,490400,483400
+EMP0367,32,Male,Diploma,ML Engineer,6,Data Science,Delhi,4,894000,944200
+EMP0368,21,Female,Bachelor's,Business Analyst,0,HR,Bangalore,2,410600,446100
+EMP0369,21,Other,Bachelor's,Database Administrator,0,Operations,Pune,3,364000,396700
+EMP0370,54,Female,Master's,ML Engineer,17,Marketing,Chennai,5,1248000,1513300
+EMP0371,52,Female,Bachelor's,Database Administrator,8,Marketing,Chennai,3,491600,516300
+EMP0372,45,Male,Bachelor's,Web Developer,0,Operations,Bangalore,4,432800,457100
+EMP0373,21,Female,PhD,Software Developer,0,Operations,Bangalore,2,577800,559400
+EMP0374,36,Male,Diploma,Software Tester,15,Data Science,Mumbai,5,716100,739900
+EMP0375,59,Male,Bachelor's,Data Analyst,16,Marketing,Delhi,4,700500,853000
+EMP0376,25,Male,12th,Database Administrator,2,Operations,Nashik,5,273000,276900
+EMP0377,42,Male,Master's,Database Administrator,5,Finance,Bangalore,4,694100,811300
+EMP0378,49,Female,Master's,Web Developer,2,Finance,Hyderabad,3,455500,556000
+EMP0379,23,Female,Bachelor's,Data Scientist,0,Marketing,Bangalore,5,703000,711200
+EMP0380,32,Male,Master's,ML Engineer,1,Operations,Nashik,3,451000,449600
+EMP0381,46,Male,Bachelor's,Software Tester,19,Data Science,Mumbai,3,909100,981700
+EMP0382,36,Other,Master's,Project Manager,8,Data Science,Nashik,4,725800,863200
+EMP0383,57,Male,Master's,Data Analyst,3,Data Science,Mumbai,4,683800,787200
+EMP0384,42,Male,Master's,Business Analyst,9,IT,Pune,5,782100,849300
+EMP0385,49,Male,12th,Project Manager,9,Marketing,Mumbai,3,606600,649700
+EMP0386,34,Female,PhD,ML Engineer,7,Data Science,Pune,4,1129100,1203200
+EMP0387,48,Female,Master's,Data Analyst,20,Finance,Pune,4,1087400,1185100
+EMP0388,25,Male,Bachelor's,Database Administrator,2,Operations,Mumbai,2,411600,433700
+EMP0389,50,Male,Master's,Business Analyst,26,HR,Hyderabad,3,1237100,1225800
+EMP0390,25,Female,Bachelor's,Data Scientist,1,HR,Nagpur,3,398200,418900
+EMP0391,32,Female,Master's,Software Tester,0,Data Science,Mumbai,3,512500,560500
+EMP0392,36,Male,Diploma,Data Scientist,15,HR,Bangalore,5,944900,1101700
+EMP0393,46,Female,Master's,Software Developer,6,HR,Hyderabad,4,627300,737200
+EMP0394,46,Male,Bachelor's,Web Developer,15,IT,Hyderabad,4,737900,795000
+EMP0395,41,Male,12th,Data Analyst,2,Finance,Bangalore,5,376400,440300
+EMP0396,59,Female,Diploma,Data Scientist,15,Finance,Nagpur,3,745600,781400
+EMP0397,56,Male,12th,Project Manager,11,IT,Hyderabad,4,727600,723300
+EMP0398,53,Female,Bachelor's,Web Developer,20,IT,Pune,3,916200,1096000
+EMP0399,50,Male,Bachelor's,Data Scientist,17,HR,Chennai,4,957200,971700
+EMP0400,57,Male,Bachelor's,HR Executive,35,Marketing,Nagpur,2,978300,1156200
+EMP0401,43,Other,Bachelor's,Software Developer,15,Operations,Delhi,5,818400,876200
+EMP0402,30,Male,Bachelor's,ML Engineer,0,Operations,Bangalore,3,573400,636600
+EMP0403,25,Female,Master's,Software Tester,0,HR,Nagpur,3,346700,348300
+EMP0404,56,Male,12th,Software Developer,5,Operations,Mumbai,4,474500,538900
+EMP0405,54,Male,Master's,Web Developer,23,IT,Chennai,3,1036000,1211500
+EMP0406,51,Male,Master's,HR Executive,26,Finance,Nagpur,4,887600,1017300
+EMP0407,30,Female,Bachelor's,Data Analyst,3,Operations,Pune,3,416100,491600
+EMP0408,39,Male,Bachelor's,Project Manager,1,HR,Chennai,4,469800,506200
+EMP0409,52,Female,Master's,Software Tester,8,Marketing,Mumbai,3,595600,613200
+EMP0410,21,Male,Diploma,Software Tester,0,HR,Nashik,2,203900,250500
+EMP0411,25,Female,12th,Software Developer,3,Data Science,Bangalore,3,533000,605800
+EMP0412,24,Male,Diploma,Web Developer,0,HR,Chennai,3,265800,263000
+EMP0413,36,Female,Master's,Data Analyst,12,IT,Bangalore,2,784200,824000
+EMP0414,44,Female,12th,Database Administrator,5,Finance,Nagpur,3,339000,383500
+EMP0415,36,Female,Bachelor's,HR Executive,2,Finance,Hyderabad,3,378500,430400
+EMP0416,22,Female,PhD,Database Administrator,1,Operations,Mumbai,2,530600,624400
+EMP0417,48,Female,Master's,Project Manager,5,IT,Nashik,3,627600,641100
+EMP0418,52,Female,Bachelor's,Data Analyst,6,Data Science,Mumbai,4,682200,780800
+EMP0419,47,Male,12th,Data Analyst,0,IT,Bangalore,2,332700,429200
+EMP0420,40,Male,Master's,HR Executive,0,HR,Mumbai,3,419500,473900
+EMP0421,44,Female,Bachelor's,Business Analyst,4,IT,Nashik,4,375000,397400
+EMP0422,32,Female,Diploma,Database Administrator,5,IT,Hyderabad,3,457500,523100
+EMP0423,55,Female,12th,Data Scientist,33,Data Science,Nagpur,4,1558900,1854000
+EMP0424,53,Male,Master's,Software Tester,14,HR,Pune,3,647700,718900
+EMP0425,53,Male,Bachelor's,Business Analyst,25,Marketing,Mumbai,3,1096400,1208300
+EMP0426,57,Male,Master's,Data Scientist,13,Marketing,Chennai,1,827300,947200
+EMP0427,32,Female,Master's,Web Developer,9,Finance,Pune,4,635600,746900
+EMP0428,23,Male,Bachelor's,HR Executive,1,Operations,Bangalore,4,385400,437300
+EMP0429,21,Male,Bachelor's,Web Developer,0,IT,Nagpur,1,298400,337300
+EMP0430,53,Male,Bachelor's,Software Tester,6,Finance,Delhi,3,452100,475000
+EMP0431,30,Male,Bachelor's,ML Engineer,9,Data Science,Nagpur,5,894200,1009400
+EMP0432,49,Female,Bachelor's,Data Scientist,23,Marketing,Mumbai,3,1221000,1318000
+EMP0433,33,Male,Master's,Business Analyst,10,IT,Chennai,3,639400,777500
+EMP0434,32,Female,Bachelor's,Data Scientist,9,Data Science,Hyderabad,5,1028100,1243800
+EMP0435,51,Male,Master's,Data Scientist,16,Operations,Nagpur,4,897300,909600
+EMP0436,22,Male,Bachelor's,HR Executive,1,Data Science,Mumbai,3,437400,407700
+EMP0437,55,Male,Bachelor's,Web Developer,23,IT,Mumbai,4,1086500,1120500
+EMP0438,43,Male,Bachelor's,Database Administrator,12,Operations,Pune,4,670500,826400
+EMP0439,37,Male,Bachelor's,ML Engineer,13,Data Science,Nagpur,3,951400,1001000
+EMP0440,46,Male,Master's,HR Executive,17,Operations,Mumbai,3,822500,874200
+EMP0441,28,Female,Diploma,Project Manager,4,IT,Pune,3,550500,561300
+EMP0442,49,Male,Bachelor's,HR Executive,25,IT,Chennai,5,985200,1105000
+EMP0443,46,Female,Diploma,Software Tester,8,Operations,Nashik,4,298900,337300
+EMP0444,30,Female,Bachelor's,ML Engineer,2,HR,Chennai,2,520000,597900
+EMP0445,46,Female,Bachelor's,Data Analyst,7,Finance,Delhi,4,532200,633200
+EMP0446,54,Male,Bachelor's,Project Manager,19,Data Science,Pune,3,1173300,1312900
+EMP0447,27,Male,PhD,Software Developer,5,Data Science,Pune,2,699800,790900
+EMP0448,24,Male,Bachelor's,HR Executive,1,HR,Mumbai,3,352300,361400
+EMP0449,31,Male,Master's,Data Scientist,5,HR,Bangalore,3,770900,820100
+EMP0450,49,Other,Bachelor's,Database Administrator,18,HR,Bangalore,4,894500,1018600
+EMP0451,56,Male,Bachelor's,Data Analyst,29,Marketing,Hyderabad,3,1168500,1288100
+EMP0452,45,Male,12th,HR Executive,20,Marketing,Bangalore,4,581800,630100
+EMP0453,41,Female,Bachelor's,HR Executive,2,Operations,Pune,3,352700,414700
+EMP0454,56,Female,Bachelor's,Business Analyst,10,Marketing,Hyderabad,2,564400,602300
+EMP0455,30,Female,Bachelor's,Business Analyst,0,IT,Chennai,5,454900,464200
+EMP0456,57,Male,12th,Data Analyst,35,Operations,Mumbai,3,1176600,1359500
+EMP0457,29,Male,Diploma,Web Developer,6,Data Science,Chennai,3,418700,425100
+EMP0458,44,Male,Bachelor's,Business Analyst,18,Finance,Nagpur,3,636800,583800
+EMP0459,55,Male,PhD,Data Scientist,11,IT,Delhi,4,1172800,1300100
+EMP0460,55,Male,Bachelor's,Project Manager,14,Data Science,Delhi,3,986900,1097900
+EMP0461,56,Male,Bachelor's,Software Developer,30,Data Science,Pune,2,1535400,1798700
+EMP0462,38,Male,Diploma,ML Engineer,10,Operations,Pune,2,604900,684600
+EMP0463,59,Male,Bachelor's,Software Developer,35,HR,Hyderabad,3,1553000,1712600
+EMP0464,52,Male,Bachelor's,Software Developer,4,HR,Mumbai,4,467000,541900
+EMP0465,44,Female,Diploma,ML Engineer,14,IT,Nashik,3,655000,657500
+EMP0466,43,Female,Bachelor's,Business Analyst,17,HR,Pune,3,649900,682600
+EMP0467,52,Female,12th,Data Analyst,10,Data Science,Nashik,2,396200,376300
+EMP0468,57,Male,12th,ML Engineer,25,HR,Chennai,3,1082200,1143400
+EMP0469,32,Male,Diploma,Software Tester,11,Marketing,Nashik,5,417700,418800
+EMP0470,33,Male,12th,Web Developer,1,HR,Bangalore,3,296800,307700
+EMP0471,43,Female,Diploma,Project Manager,19,Data Science,Mumbai,5,1188000,1385600
+EMP0472,45,Female,Bachelor's,Database Administrator,14,Operations,Delhi,3,622500,696900
+EMP0473,55,Male,Master's,Business Analyst,3,IT,Delhi,2,561800,614600
+EMP0474,50,Female,Bachelor's,Web Developer,21,Finance,Nashik,4,719000,685800
+EMP0475,37,Male,Bachelor's,ML Engineer,5,HR,Delhi,3,644700,668400
+EMP0476,40,Male,Bachelor's,Software Tester,18,Data Science,Chennai,4,851000,880200
+EMP0477,45,Female,Master's,Database Administrator,10,Finance,Mumbai,5,808100,903100
+EMP0478,42,Female,Bachelor's,Project Manager,1,Finance,Bangalore,2,600100,694400
+EMP0479,33,Female,12th,Project Manager,10,Marketing,Mumbai,2,636600,678200
+EMP0480,39,Female,Bachelor's,Business Analyst,7,Finance,Pune,4,552100,585200
+EMP0481,56,Male,Diploma,ML Engineer,28,Operations,Nashik,3,1022500,1178900
+EMP0482,32,Female,Bachelor's,Web Developer,10,Data Science,Mumbai,2,693800,734400
+EMP0483,39,Male,Bachelor's,Data Analyst,4,Data Science,Chennai,1,455600,521000
+EMP0484,32,Female,Master's,Web Developer,1,HR,Delhi,1,360200,434400
+EMP0485,29,Male,Bachelor's,Web Developer,6,HR,Nagpur,4,341300,390100
+EMP0486,27,Female,Master's,Project Manager,5,HR,Mumbai,2,654100,690400
+EMP0487,48,Male,PhD,Data Analyst,17,Operations,Nashik,3,746100,898100
+EMP0488,34,Female,Diploma,Data Analyst,13,Finance,Bangalore,4,654300,705800
+EMP0489,51,Male,Bachelor's,Business Analyst,21,Finance,Delhi,3,999900,1016100
+EMP0490,39,Female,Bachelor's,Database Administrator,9,Marketing,Bangalore,1,561300,592100
+EMP0491,36,Male,Bachelor's,HR Executive,2,Operations,Nashik,4,282800,316700
+EMP0492,25,Male,Bachelor's,Software Developer,0,HR,Delhi,1,379600,433600
+EMP0493,55,Male,Master's,Software Developer,34,IT,Pune,4,2058000,2340900
+EMP0494,32,Male,Master's,Project Manager,10,Marketing,Delhi,4,851400,1001300
+EMP0495,45,Female,Bachelor's,HR Executive,11,IT,Pune,3,532100,559600
+EMP0496,41,Male,Bachelor's,Database Administrator,11,Finance,Bangalore,3,732400,675000
+EMP0497,56,Other,Master's,HR Executive,2,Marketing,Bangalore,3,434200,512900
+EMP0498,43,Male,PhD,Business Analyst,20,Marketing,Nashik,3,904600,1063300
+EMP0499,36,Male,Master's,Web Developer,6,Data Science,Pune,4,627600,702000
+EMP0500,59,Female,12th,Project Manager,13,Finance,Bangalore,4,837400,810200
+EMP0501,59,Female,Bachelor's,Data Analyst,27,Finance,Pune,3,1106300,1270800
+EMP0502,34,Male,12th,Project Manager,10,Operations,Bangalore,4,690800,828600
+EMP0503,51,Female,Bachelor's,Software Developer,6,Marketing,Delhi,5,638800,718500
+EMP0504,25,Female,12th,Database Administrator,0,Finance,Mumbai,5,391900,487900
+EMP0505,55,Male,Bachelor's,HR Executive,20,Marketing,Chennai,3,581500,613300
+EMP0506,43,Other,Bachelor's,Database Administrator,9,Operations,Nagpur,3,439900,506200
+EMP0507,49,Other,Diploma,Business Analyst,10,Operations,Chennai,3,471600,529600
+EMP0508,31,Female,Bachelor's,Project Manager,2,Data Science,Delhi,5,804800,886200
+EMP0509,38,Male,Bachelor's,ML Engineer,15,Marketing,Hyderabad,2,864500,947500
+EMP0510,32,Female,Bachelor's,Project Manager,5,Finance,Chennai,3,607000,571600
+EMP0511,29,Male,Diploma,Data Analyst,4,Finance,Mumbai,3,435000,451200
+EMP0512,30,Male,Bachelor's,Project Manager,3,Marketing,Hyderabad,3,549900,549700
+EMP0513,37,Male,Master's,Software Tester,11,Marketing,Bangalore,3,699500,862900
+EMP0514,58,Male,12th,Business Analyst,31,Marketing,Nagpur,5,869600,941700
+EMP0515,27,Female,12th,Data Scientist,1,HR,Nagpur,2,290500,302200
+EMP0516,33,Female,Bachelor's,Business Analyst,6,Finance,Bangalore,3,526400,606400
+EMP0517,29,Female,Master's,HR Executive,4,Operations,Bangalore,2,477900,476500
+EMP0518,47,Male,Bachelor's,Data Scientist,3,Finance,Pune,2,531200,595000
+EMP0519,22,Male,Bachelor's,HR Executive,1,HR,Bangalore,3,353600,403800
+EMP0520,25,Male,Bachelor's,HR Executive,0,Marketing,Nashik,3,240700,270300
+EMP0521,49,Other,Bachelor's,Data Analyst,24,Data Science,Chennai,3,1157300,1350100
+EMP0522,57,Male,12th,Data Analyst,34,Marketing,Bangalore,3,1176700,1512700
+EMP0523,58,Female,Bachelor's,Web Developer,35,Marketing,Nashik,2,1034300,1225000
+EMP0524,39,Female,Master's,Software Developer,17,HR,Bangalore,3,1051000,1314800
+EMP0525,28,Male,Bachelor's,Web Developer,0,Finance,Pune,5,410300,403000
+EMP0526,21,Female,Master's,Web Developer,0,Marketing,Nashik,5,361200,391000
+EMP0527,42,Male,Master's,Software Developer,7,Finance,Chennai,3,601300,628800
+EMP0528,37,Female,Diploma,ML Engineer,16,IT,Mumbai,3,1102200,1349500
+EMP0529,27,Female,Master's,Data Scientist,0,Operations,Nashik,5,475000,476000
+EMP0530,45,Male,12th,Database Administrator,10,Finance,Delhi,1,449400,455300
+EMP0531,24,Male,Bachelor's,Web Developer,2,Data Science,Pune,4,479000,520300
+EMP0532,56,Female,Diploma,Project Manager,33,Operations,Hyderabad,5,1690000,1878100
+EMP0533,26,Female,12th,Project Manager,5,Data Science,Chennai,2,505500,522000
+EMP0534,51,Male,Bachelor's,HR Executive,21,Marketing,Nashik,2,516500,611100
+EMP0535,39,Female,Bachelor's,Software Developer,13,Operations,Delhi,5,791300,996400
+EMP0536,59,Female,Bachelor's,HR Executive,2,Finance,Delhi,3,388000,424600
+EMP0537,47,Female,Bachelor's,Software Tester,11,Operations,Chennai,1,456300,478800
+EMP0538,30,Male,12th,Software Tester,3,Marketing,Chennai,3,272400,340800
+EMP0539,46,Female,Diploma,Database Administrator,11,HR,Delhi,3,524800,595300
+EMP0540,39,Female,Bachelor's,Data Analyst,12,Data Science,Bangalore,4,889300,983600
+EMP0541,59,Male,Bachelor's,Data Analyst,1,Marketing,Delhi,4,411400,410200
+EMP0542,23,Male,Master's,Software Developer,1,HR,Bangalore,5,564300,583300
+EMP0543,33,Other,Bachelor's,Software Developer,6,Operations,Hyderabad,3,523300,583000
+EMP0544,48,Male,Master's,Web Developer,16,Operations,Pune,3,758100,811800
+EMP0545,40,Female,Bachelor's,Software Tester,6,Marketing,Nagpur,3,355000,403800
+EMP0546,48,Male,Bachelor's,Web Developer,27,Finance,Bangalore,3,1282900,1422100
+EMP0547,28,Male,Bachelor's,Data Analyst,5,Operations,Delhi,2,396600,425700
+EMP0548,59,Female,Bachelor's,Data Scientist,29,Finance,Delhi,5,1879300,2094500
+EMP0549,21,Male,Bachelor's,Data Scientist,0,Finance,Mumbai,4,572800,627400
+EMP0550,23,Male,Master's,Software Developer,0,Finance,Delhi,3,475400,491200
+EMP0551,33,Male,Bachelor's,HR Executive,5,IT,Pune,4,471100,513700
+EMP0552,48,Female,Master's,Data Analyst,18,HR,Nashik,3,656200,688100
+EMP0553,45,Male,Master's,Data Scientist,23,HR,Nashik,3,971600,1117700
+EMP0554,53,Male,Master's,Data Analyst,5,Operations,Delhi,4,586000,636200
+EMP0555,58,Female,Master's,Business Analyst,26,Operations,Mumbai,3,1220200,1312800
+EMP0556,26,Male,Bachelor's,Project Manager,1,Finance,Bangalore,5,649400,712000
+EMP0557,52,Female,Bachelor's,Software Tester,23,IT,Pune,4,1018100,1206400
+EMP0558,41,Male,Bachelor's,Web Developer,4,Finance,Mumbai,3,510700,573500
+EMP0559,36,Female,Bachelor's,Data Analyst,7,IT,Bangalore,4,614100,682400
+EMP0560,41,Male,Bachelor's,Project Manager,5,Finance,Pune,2,616900,680600
+EMP0561,31,Female,Master's,Business Analyst,1,Data Science,Delhi,3,611000,706100
+EMP0562,57,Male,Bachelor's,Web Developer,14,Data Science,Nashik,3,588000,565300
+EMP0563,56,Male,Bachelor's,Data Analyst,10,Marketing,Pune,3,505800,485800
+EMP0564,55,Male,Diploma,Software Developer,21,Finance,Delhi,4,906500,1094400
+EMP0565,39,Male,Bachelor's,Project Manager,0,Operations,Hyderabad,3,468600,526000
+EMP0566,40,Male,Diploma,Web Developer,17,HR,Nagpur,4,489600,538400
+EMP0567,38,Male,Master's,Data Analyst,11,Marketing,Pune,3,666500,792200
+EMP0568,34,Female,Bachelor's,Project Manager,11,Operations,Nagpur,3,666800,714500
+EMP0569,35,Male,Diploma,Business Analyst,8,Data Science,Pune,4,571300,649500
+EMP0570,51,Male,12th,Data Analyst,10,Finance,Nagpur,3,336000,330000
+EMP0571,21,Female,Bachelor's,Data Analyst,0,Marketing,Hyderabad,3,390000,401800
+EMP0572,23,Female,Bachelor's,Data Analyst,2,Finance,Nashik,3,310800,347500
+EMP0573,36,Male,Bachelor's,Database Administrator,6,Data Science,Chennai,3,577700,644100
+EMP0574,43,Male,12th,Software Developer,20,Marketing,Bangalore,1,744900,834600
+EMP0575,31,Male,Bachelor's,Business Analyst,1,Data Science,Nagpur,4,429400,481100
+EMP0576,32,Female,Bachelor's,Web Developer,10,IT,Hyderabad,3,655900,751400
+EMP0577,30,Female,Bachelor's,Database Administrator,5,Data Science,Nagpur,3,465000,530000
+EMP0578,52,Male,Bachelor's,HR Executive,9,Finance,Nashik,5,419500,509000
+EMP0579,36,Female,Bachelor's,Database Administrator,2,HR,Nagpur,3,328200,318800
+EMP0580,28,Female,Diploma,Software Tester,3,Data Science,Hyderabad,4,467500,511100
+EMP0581,58,Female,PhD,Software Tester,28,Operations,Delhi,2,1380900,1398800
+EMP0582,32,Female,Bachelor's,Data Analyst,9,HR,Hyderabad,3,481200,562500
+EMP0583,44,Male,Bachelor's,Database Administrator,17,IT,Chennai,4,847300,1024400
+EMP0584,48,Male,Diploma,HR Executive,13,Marketing,Chennai,3,464200,488600
+EMP0585,28,Male,Bachelor's,Database Administrator,1,Marketing,Chennai,4,382200,452900
+EMP0586,48,Male,12th,Software Developer,27,HR,Mumbai,3,1051000,1094700
+EMP0587,56,Male,Bachelor's,Software Developer,23,Marketing,Nashik,2,693900,751900
+EMP0588,46,Female,PhD,HR Executive,7,Data Science,Delhi,3,758100,912600
+EMP0589,28,Male,Bachelor's,Database Administrator,1,HR,Mumbai,3,445500,497500
+EMP0590,48,Male,12th,Project Manager,21,Finance,Nashik,4,756500,789500
+EMP0591,48,Male,12th,Software Developer,12,Data Science,Delhi,3,609600,577400
+EMP0592,57,Female,Bachelor's,Software Developer,7,Data Science,Nagpur,5,559100,623000
+EMP0593,56,Male,Diploma,Data Scientist,3,Data Science,Delhi,5,662100,713700
+EMP0594,47,Male,12th,Database Administrator,26,Finance,Hyderabad,3,897400,865300
+EMP0595,37,Male,Master's,Software Developer,3,IT,Mumbai,3,628500,697900
+EMP0596,29,Male,Bachelor's,Business Analyst,4,Operations,Nagpur,4,330700,317500
+EMP0597,53,Other,Bachelor's,Database Administrator,32,Marketing,Hyderabad,5,1778600,1953800
+EMP0598,40,Female,Master's,Software Tester,16,HR,Nashik,3,535300,594800
+EMP0599,33,Male,Diploma,Data Scientist,1,IT,Delhi,3,546800,546300
+EMP0600,48,Female,PhD,Software Developer,7,HR,Hyderabad,3,700000,725500
+EMP0601,49,Female,Bachelor's,Data Scientist,6,Marketing,Nagpur,4,550800,650500
+EMP0602,33,Female,Master's,Software Tester,9,Finance,Mumbai,3,675400,680200
+EMP0603,55,Male,Bachelor's,HR Executive,33,Data Science,Mumbai,4,1490900,1654000
+EMP0604,26,Male,Master's,HR Executive,3,Data Science,Chennai,2,463400,489200
+EMP0605,38,Male,PhD,Database Administrator,6,Finance,Delhi,1,621300,685900
+EMP0606,25,Female,Bachelor's,Software Tester,3,IT,Hyderabad,3,493800,580900
+EMP0607,45,Male,PhD,ML Engineer,13,IT,Chennai,3,1142300,1451700
+EMP0608,22,Male,Bachelor's,ML Engineer,0,HR,Nagpur,3,382000,392500
+EMP0609,30,Male,Bachelor's,Database Administrator,1,Finance,Chennai,3,449900,495900
+EMP0610,50,Female,Bachelor's,Data Analyst,5,IT,Pune,3,497400,552400
+EMP0611,25,Male,Bachelor's,Data Scientist,3,Finance,Nashik,2,465000,470000
+EMP0612,53,Female,Diploma,Data Scientist,17,Marketing,Chennai,3,942700,1089600
+EMP0613,21,Female,Bachelor's,HR Executive,0,Data Science,Nashik,5,300900,337700
+EMP0614,38,Male,Bachelor's,ML Engineer,11,Data Science,Nagpur,3,775100,811100
+EMP0615,52,Female,Master's,Web Developer,15,Data Science,Pune,3,870300,1019500
+EMP0616,31,Male,Master's,Software Developer,8,Finance,Mumbai,3,695500,702400
+EMP0617,41,Female,Bachelor's,Software Developer,6,Finance,Delhi,5,606600,698100
+EMP0618,46,Male,Bachelor's,Software Developer,5,HR,Bangalore,3,549100,596400
+EMP0619,45,Female,Bachelor's,HR Executive,4,Data Science,Bangalore,4,592000,706300
+EMP0620,42,Female,Diploma,Software Tester,2,HR,Delhi,4,320500,351100
+EMP0621,47,Female,12th,Project Manager,11,Data Science,Nagpur,4,601500,638400
+EMP0622,33,Female,Bachelor's,ML Engineer,9,HR,Pune,2,633900,699900
+EMP0623,53,Male,Bachelor's,ML Engineer,19,HR,Pune,4,1083100,1210900
+EMP0624,54,Female,PhD,Web Developer,18,Marketing,Nashik,2,736400,706100
+EMP0625,55,Female,Bachelor's,Data Scientist,10,HR,Mumbai,3,785900,1005600
+EMP0626,21,Female,Bachelor's,Data Analyst,0,Finance,Hyderabad,4,426100,467700
+EMP0627,41,Male,Bachelor's,Database Administrator,7,HR,Chennai,3,466000,468000
+EMP0628,26,Female,Diploma,Data Scientist,2,Data Science,Pune,4,597700,625500
+EMP0629,48,Female,Bachelor's,Software Tester,22,HR,Delhi,1,750100,791500
+EMP0630,37,Female,Bachelor's,Database Administrator,6,IT,Hyderabad,4,568900,647700
+EMP0631,25,Male,Bachelor's,ML Engineer,4,Operations,Bangalore,3,668500,782100
+EMP0632,51,Female,Bachelor's,Software Tester,6,Data Science,Hyderabad,3,512700,650300
+EMP0633,25,Male,PhD,Database Administrator,1,IT,Mumbai,2,618200,700000
+EMP0634,58,Female,Master's,Web Developer,18,Data Science,Delhi,5,1192300,1247900
+EMP0635,23,Male,Bachelor's,Web Developer,1,Finance,Mumbai,2,381600,413100
+EMP0636,43,Female,Bachelor's,Business Analyst,8,Operations,Hyderabad,2,491600,518000
+EMP0637,57,Other,Bachelor's,Project Manager,17,Operations,Chennai,3,876900,905200
+EMP0638,57,Male,Diploma,Web Developer,24,Finance,Nagpur,4,725100,814200
+EMP0639,30,Other,Bachelor's,ML Engineer,3,Operations,Pune,3,567600,607000
+EMP0640,30,Male,12th,Data Analyst,8,Finance,Delhi,2,405600,478600
+EMP0641,39,Female,Bachelor's,Software Developer,18,IT,Nagpur,3,773900,923200
+EMP0642,37,Female,Bachelor's,Business Analyst,6,Marketing,Hyderabad,3,450100,502000
+EMP0643,41,Female,Diploma,Software Developer,14,Data Science,Pune,3,798200,795400
+EMP0644,34,Female,PhD,Project Manager,10,Finance,Nashik,3,698600,727100
+EMP0645,29,Female,Master's,Database Administrator,7,Data Science,Nagpur,4,657500,695900
+EMP0646,21,Male,Master's,HR Executive,0,IT,Nagpur,3,386200,443600
+EMP0647,33,Male,Bachelor's,Web Developer,9,Marketing,Hyderabad,3,519700,569100
+EMP0648,24,Female,Master's,Data Analyst,2,IT,Bangalore,3,597600,615700
+EMP0649,21,Female,Diploma,Project Manager,0,Operations,Hyderabad,5,478000,537300
+EMP0650,52,Female,Master's,Software Developer,3,Data Science,Nagpur,5,556500,632600
+EMP0651,54,Female,Diploma,Business Analyst,18,Marketing,Pune,4,685900,766100
+EMP0652,48,Male,Master's,Web Developer,27,Operations,Chennai,3,1060500,1132700
+EMP0653,51,Female,Bachelor's,ML Engineer,20,Marketing,Bangalore,2,1262700,1346000
+EMP0654,28,Male,Master's,Web Developer,2,Operations,Hyderabad,3,474900,540400
+EMP0655,59,Male,Master's,Business Analyst,13,IT,Chennai,3,759200,926300
+EMP0656,46,Male,Diploma,Business Analyst,0,Finance,Delhi,3,340400,419100
+EMP0657,54,Male,Bachelor's,HR Executive,9,Data Science,Hyderabad,4,609400,608000
+EMP0658,23,Male,PhD,Web Developer,2,HR,Nagpur,4,421700,440100
+EMP0659,32,Male,Bachelor's,Web Developer,5,HR,Chennai,4,423900,425500
+EMP0660,21,Female,Master's,HR Executive,0,IT,Nagpur,3,340400,383600
+EMP0661,25,Male,Bachelor's,Software Tester,2,Data Science,Nashik,4,390000,461400
+EMP0662,50,Male,Bachelor's,Software Tester,4,Data Science,Chennai,3,458500,485100
+EMP0663,50,Male,Bachelor's,Database Administrator,8,IT,Chennai,2,536800,571100
+EMP0664,37,Male,Diploma,Software Tester,10,Data Science,Hyderabad,4,590600,558000
+EMP0665,43,Male,Master's,Data Scientist,15,Finance,Nagpur,1,773300,910400
+EMP0666,35,Male,Bachelor's,Web Developer,1,IT,Delhi,3,440500,512100
+EMP0667,57,Female,Bachelor's,Data Analyst,11,Finance,Mumbai,3,699000,840500
+EMP0668,41,Female,Bachelor's,Web Developer,5,Data Science,Bangalore,4,633500,713000
+EMP0669,34,Female,Bachelor's,Data Scientist,10,IT,Mumbai,4,970400,1060200
+EMP0670,22,Male,Master's,Data Scientist,0,Data Science,Bangalore,3,779400,814500
+EMP0671,31,Male,PhD,Software Developer,7,IT,Delhi,4,871500,1037300
+EMP0672,59,Female,Bachelor's,Web Developer,28,Data Science,Chennai,3,1211200,1348900
+EMP0673,58,Male,Master's,Project Manager,29,Finance,Chennai,3,1698000,1919800
+EMP0674,54,Male,Master's,Data Scientist,1,Finance,Hyderabad,4,628700,680800
+EMP0675,58,Male,Bachelor's,Data Analyst,8,Data Science,Nashik,4,497300,541500
+EMP0676,54,Male,PhD,HR Executive,1,IT,Nagpur,5,481400,503300
+EMP0677,38,Male,Diploma,Database Administrator,0,HR,Nagpur,3,251300,290500
+EMP0678,50,Male,Diploma,Software Developer,9,Finance,Nagpur,4,425400,440200
+EMP0679,35,Female,Master's,HR Executive,1,Finance,Hyderabad,4,472900,530600
+EMP0680,47,Male,Bachelor's,Software Developer,11,Operations,Bangalore,5,803600,884100
+EMP0681,54,Female,Master's,Data Analyst,7,HR,Chennai,2,450900,527700
+EMP0682,58,Female,Master's,Business Analyst,35,Data Science,Delhi,4,2316000,2496400
+EMP0683,53,Female,12th,Web Developer,32,IT,Nagpur,3,912500,950700
+EMP0684,44,Female,Master's,ML Engineer,14,Operations,Mumbai,3,1135400,1246000
+EMP0685,35,Female,Bachelor's,Project Manager,5,Data Science,Nagpur,3,494400,554000
+EMP0686,50,Male,Bachelor's,HR Executive,11,Marketing,Chennai,3,527200,608900
+EMP0687,37,Male,Bachelor's,Web Developer,7,Finance,Hyderabad,3,515600,597400
+EMP0688,25,Male,Master's,Project Manager,4,Marketing,Delhi,4,705000,716800
+EMP0689,49,Female,12th,Business Analyst,18,Finance,Nashik,3,501000,527600
+EMP0690,24,Female,Bachelor's,ML Engineer,3,Finance,Delhi,4,728700,766400
+EMP0691,30,Male,Bachelor's,Project Manager,0,Marketing,Mumbai,3,558700,594100
+EMP0692,37,Female,Master's,Project Manager,10,Marketing,Nagpur,2,641000,757100
+EMP0693,30,Male,Bachelor's,HR Executive,3,Data Science,Nagpur,3,337500,420500
+EMP0694,37,Female,Diploma,Software Tester,0,Operations,Pune,3,289300,334200
+EMP0695,40,Male,Bachelor's,ML Engineer,7,Operations,Bangalore,3,745600,764000
+EMP0696,44,Male,Bachelor's,Web Developer,4,Marketing,Mumbai,2,433000,409600
+EMP0697,25,Male,Master's,Business Analyst,0,Data Science,Pune,3,580400,642300
+EMP0698,54,Male,Bachelor's,ML Engineer,7,Operations,Delhi,3,653000,755800
+EMP0699,26,Male,Diploma,Data Analyst,0,Data Science,Nashik,3,298300,384500
+EMP0700,22,Male,PhD,Software Tester,1,Data Science,Bangalore,3,662800,642300
+EMP0701,33,Female,12th,Data Analyst,1,Finance,Mumbai,2,308600,369400
+EMP0702,31,Male,PhD,Business Analyst,8,Operations,Nagpur,5,552700,603500
+EMP0703,43,Male,Bachelor's,HR Executive,22,Operations,Delhi,4,855300,798200
+EMP0704,36,Female,Master's,HR Executive,2,Finance,Mumbai,4,531400,544500
+EMP0705,51,Female,Bachelor's,Business Analyst,17,Marketing,Nagpur,2,565600,682100
+EMP0706,31,Male,12th,Software Developer,6,Finance,Chennai,4,435900,483200
+EMP0707,36,Male,Master's,Business Analyst,14,Operations,Bangalore,4,873200,828400
+EMP0708,28,Male,Master's,Software Tester,4,Operations,Chennai,4,497900,504100
+EMP0709,24,Male,Master's,Data Scientist,1,Marketing,Chennai,2,577900,641100
+EMP0710,24,Female,Diploma,HR Executive,3,Finance,Nagpur,4,271500,297300
+EMP0711,45,Male,Master's,Database Administrator,17,IT,Nashik,4,765500,785000
+EMP0712,23,Male,Master's,Software Tester,0,IT,Delhi,3,455200,541600
+EMP0713,52,Female,Bachelor's,Software Tester,2,Marketing,Hyderabad,4,368800,400000
+EMP0714,23,Male,Master's,Software Tester,1,Finance,Nagpur,3,363400,408300
+EMP0715,47,Female,Master's,Project Manager,22,Finance,Nashik,3,933900,1068800
+EMP0716,49,Male,Bachelor's,Software Tester,13,Data Science,Hyderabad,1,664200,778500
+EMP0717,52,Female,12th,HR Executive,23,Operations,Delhi,4,619200,634400
+EMP0718,39,Male,Bachelor's,Data Scientist,1,HR,Chennai,2,485700,501600
+EMP0719,41,Female,12th,Data Scientist,13,Marketing,Bangalore,3,800400,862000
+EMP0720,25,Female,Bachelor's,Software Tester,2,HR,Bangalore,3,414000,416300
+EMP0721,38,Male,Bachelor's,Data Analyst,15,HR,Delhi,3,655400,699800
+EMP0722,48,Female,12th,HR Executive,7,Marketing,Delhi,2,335800,363100
+EMP0723,42,Female,Bachelor's,HR Executive,6,Finance,Mumbai,4,521200,521700
+EMP0724,41,Female,Diploma,ML Engineer,10,Marketing,Nashik,4,613600,614800
+EMP0725,26,Female,Master's,Web Developer,2,HR,Chennai,2,375700,413600
+EMP0726,21,Female,Master's,Software Developer,0,Operations,Nashik,2,352000,380300
+EMP0727,25,Male,12th,Software Developer,0,Operations,Delhi,2,363300,439800
+EMP0728,32,Male,PhD,Data Analyst,5,Operations,Pune,4,615600,600400
+EMP0729,46,Female,Bachelor's,Software Developer,7,Finance,Pune,3,631700,701500
+EMP0730,54,Male,Bachelor's,ML Engineer,26,IT,Hyderabad,3,1700600,1844700
+EMP0731,34,Female,12th,Business Analyst,11,Marketing,Hyderabad,2,491400,588300
+EMP0732,46,Female,Bachelor's,Software Developer,7,Operations,Pune,4,575100,601700
+EMP0733,47,Male,Master's,HR Executive,1,Marketing,Delhi,4,454800,480500
+EMP0734,29,Male,Master's,Business Analyst,0,Operations,Delhi,4,439400,516000
+EMP0735,46,Female,12th,Software Developer,0,Finance,Hyderabad,4,354600,418000
+EMP0736,42,Male,12th,HR Executive,14,IT,Nagpur,2,358200,416000
+EMP0737,50,Female,Bachelor's,HR Executive,13,IT,Delhi,2,536200,546700
+EMP0738,37,Male,Bachelor's,Software Tester,15,Operations,Pune,1,570100,543600
+EMP0739,46,Female,Diploma,Data Scientist,8,Finance,Nashik,3,482400,530200
+EMP0740,56,Male,Bachelor's,Data Analyst,32,Data Science,Delhi,2,1547000,1763200
+EMP0741,21,Female,Master's,ML Engineer,0,Marketing,Chennai,3,617300,716500
+EMP0742,28,Male,Master's,Project Manager,3,Marketing,Delhi,3,645900,759600
+EMP0743,55,Female,Bachelor's,Web Developer,28,HR,Nagpur,5,911800,1025100
+EMP0744,35,Male,Master's,Software Developer,12,Finance,Hyderabad,4,849200,929900
+EMP0745,42,Female,Bachelor's,Software Developer,20,HR,Delhi,4,896000,960400
+EMP0746,34,Female,Bachelor's,Business Analyst,9,Operations,Bangalore,4,603000,622200
+EMP0747,46,Male,Diploma,Business Analyst,20,HR,Mumbai,2,724000,823400
+EMP0748,48,Male,Bachelor's,Web Developer,4,IT,Pune,4,433700,419700
+EMP0749,43,Male,PhD,Software Developer,9,Marketing,Chennai,3,806600,961400
+EMP0750,34,Female,Bachelor's,Database Administrator,5,HR,Chennai,4,475000,603100
+EMP0751,44,Female,Bachelor's,ML Engineer,23,IT,Chennai,3,1543400,1571100
+EMP0752,22,Male,Bachelor's,Software Developer,0,Finance,Bangalore,5,600700,678800
+EMP0753,46,Male,Diploma,Data Scientist,24,HR,Chennai,3,1116300,1290200
+EMP0754,34,Male,Master's,Web Developer,12,Operations,Chennai,3,617400,624100
+EMP0755,27,Female,Bachelor's,Database Administrator,0,Operations,Hyderabad,5,436600,438300
+EMP0756,23,Male,Bachelor's,ML Engineer,0,Operations,Nashik,1,362500,379900
+EMP0757,43,Other,Bachelor's,Software Developer,14,Marketing,Mumbai,4,842100,946100
+EMP0758,38,Male,Bachelor's,Project Manager,13,HR,Bangalore,4,953300,1023500
+EMP0759,58,Female,12th,Software Tester,7,Finance,Mumbai,4,420300,492300
+EMP0760,55,Male,Bachelor's,Data Scientist,9,HR,Pune,5,745600,876300
+EMP0761,35,Male,Diploma,Project Manager,8,Marketing,Hyderabad,5,665200,704200
+EMP0762,45,Female,Master's,Business Analyst,16,IT,Delhi,2,996800,1077500
+EMP0763,57,Female,Master's,Business Analyst,2,Marketing,Nashik,4,412000,491300
+EMP0764,48,Other,Master's,Software Developer,10,Operations,Hyderabad,4,763300,838000
+EMP0765,30,Male,Bachelor's,Business Analyst,9,IT,Mumbai,4,641200,683400
+EMP0766,59,Male,Bachelor's,Data Scientist,24,Operations,Bangalore,2,1368600,1434100
+EMP0767,37,Female,Diploma,ML Engineer,16,Data Science,Pune,4,1194500,1235600
+EMP0768,59,Female,Master's,HR Executive,24,Marketing,Pune,5,1038400,1134600
+EMP0769,42,Male,Bachelor's,Data Analyst,10,Marketing,Hyderabad,5,610700,628900
+EMP0770,46,Male,Bachelor's,Web Developer,21,Finance,Delhi,3,933200,1146500
+EMP0771,45,Male,Bachelor's,ML Engineer,3,HR,Bangalore,1,577200,618700
+EMP0772,37,Female,Diploma,HR Executive,6,IT,Delhi,3,387700,400100
+EMP0773,33,Male,Bachelor's,Database Administrator,4,IT,Delhi,4,612600,677700
+EMP0774,40,Male,12th,Data Scientist,13,Finance,Chennai,4,727500,843500
+EMP0775,45,Male,Master's,Project Manager,6,Finance,Bangalore,3,806800,855400
+EMP0776,24,Male,Bachelor's,HR Executive,3,HR,Mumbai,2,367500,409400
+EMP0777,30,Male,12th,Data Scientist,7,Operations,Hyderabad,3,579000,713300
+EMP0778,23,Male,Bachelor's,Software Tester,0,HR,Hyderabad,3,312300,334100
+EMP0779,38,Male,12th,Project Manager,3,Marketing,Chennai,5,528600,664700
+EMP0780,56,Female,Bachelor's,Business Analyst,29,Operations,Nagpur,4,989500,1152800
+EMP0781,42,Male,Master's,Business Analyst,11,Data Science,Hyderabad,3,832900,890300
+EMP0782,54,Male,12th,Project Manager,12,HR,Pune,3,613000,739600
+EMP0783,28,Female,Master's,Database Administrator,3,Finance,Mumbai,2,542600,587400
+EMP0784,39,Female,12th,Database Administrator,5,Operations,Bangalore,5,451700,456600
+EMP0785,57,Male,Diploma,Database Administrator,22,HR,Hyderabad,3,836100,856600
+EMP0786,26,Male,Master's,HR Executive,3,IT,Mumbai,3,494900,563700
+EMP0787,46,Male,Bachelor's,Web Developer,19,Data Science,Chennai,3,938800,973500
+EMP0788,54,Female,Diploma,HR Executive,15,Marketing,Hyderabad,4,534600,586100
+EMP0789,26,Other,Bachelor's,Software Developer,5,IT,Bangalore,4,623800,701500
+EMP0790,57,Female,Bachelor's,Data Analyst,28,IT,Nashik,4,959700,1081600
+EMP0791,53,Female,Master's,Project Manager,10,Data Science,Bangalore,3,1141800,1359200
+EMP0792,42,Female,Bachelor's,ML Engineer,0,Marketing,Bangalore,3,655200,693200
+EMP0793,41,Male,Master's,Data Analyst,6,Finance,Bangalore,2,634400,674600
+EMP0794,26,Male,Master's,Software Tester,3,Operations,Hyderabad,4,465700,460800
+EMP0795,26,Female,Bachelor's,HR Executive,2,Marketing,Nagpur,1,268400,304900
+EMP0796,24,Female,Master's,HR Executive,2,HR,Bangalore,3,458800,523800
+EMP0797,50,Male,Bachelor's,Data Scientist,6,IT,Chennai,4,750400,786600
+EMP0798,31,Female,PhD,Data Analyst,9,HR,Pune,4,703300,813600
+EMP0799,50,Male,12th,Data Scientist,29,Finance,Pune,3,1415700,1793400
+EMP0800,51,Male,Bachelor's,ML Engineer,15,HR,Chennai,3,817400,863300
+EMP0801,44,Male,Bachelor's,Data Scientist,7,Marketing,Mumbai,2,804300,938800
+EMP0802,29,Male,Bachelor's,Data Analyst,8,HR,Nagpur,4,412300,503200
+EMP0803,23,Female,Bachelor's,Project Manager,0,Finance,Mumbai,4,607000,620200
+EMP0804,51,Male,Master's,Software Tester,1,Finance,Chennai,3,421300,461500
+EMP0805,57,Female,12th,HR Executive,12,Finance,Pune,3,423600,413300
+EMP0806,56,Female,Diploma,ML Engineer,35,Marketing,Delhi,4,2180400,2502900
+EMP0807,44,Female,Master's,HR Executive,23,Finance,Pune,4,1023200,1014800
+EMP0808,51,Male,Bachelor's,Software Developer,11,IT,Nashik,3,570200,586300
+EMP0809,26,Male,PhD,Software Tester,0,Finance,Bangalore,3,553600,476600
+EMP0810,22,Male,Master's,Web Developer,1,HR,Delhi,2,382000,448600
+EMP0811,40,Other,PhD,Data Scientist,12,Operations,Pune,2,905300,956800
+EMP0812,48,Female,Master's,Business Analyst,17,HR,Hyderabad,5,929000,901100
+EMP0813,31,Male,Bachelor's,Data Analyst,10,Operations,Hyderabad,4,533400,596900
+EMP0814,24,Female,Diploma,HR Executive,2,HR,Mumbai,4,311800,348000
+EMP0815,35,Male,Master's,Data Scientist,14,Marketing,Delhi,1,928800,958100
+EMP0816,26,Female,Bachelor's,ML Engineer,0,HR,Mumbai,4,625600,834500
+EMP0817,50,Male,12th,HR Executive,19,Marketing,Bangalore,3,650200,764400
+EMP0818,58,Female,Bachelor's,Web Developer,11,Marketing,Bangalore,3,645700,685400
+EMP0819,22,Male,PhD,Software Tester,0,Finance,Nashik,3,404000,442400
+EMP0820,35,Female,Bachelor's,Software Tester,8,IT,Chennai,2,454900,521200
+EMP0821,31,Female,Bachelor's,HR Executive,6,Operations,Chennai,4,422500,427600
+EMP0822,28,Female,Bachelor's,ML Engineer,7,Finance,Nagpur,3,573500,578500
+EMP0823,46,Male,Diploma,Software Tester,15,Finance,Mumbai,2,551200,638600
+EMP0824,25,Male,Bachelor's,Software Tester,2,Marketing,Bangalore,2,446800,451100
+EMP0825,26,Male,Bachelor's,Web Developer,0,Marketing,Chennai,2,331600,350400
+EMP0826,46,Male,12th,Data Analyst,12,Operations,Mumbai,2,488500,535300
+EMP0827,24,Male,Master's,ML Engineer,2,HR,Bangalore,3,732100,718800
+EMP0828,39,Female,Bachelor's,ML Engineer,12,HR,Pune,4,836400,1044400
+EMP0829,40,Female,Master's,Project Manager,4,Finance,Mumbai,1,658100,753000
+EMP0830,53,Male,Master's,Project Manager,4,Data Science,Pune,1,756300,842700
+EMP0831,40,Male,Diploma,Software Tester,12,Data Science,Mumbai,3,612100,673500
+EMP0832,32,Male,Bachelor's,Business Analyst,11,HR,Nagpur,4,464100,496400
+EMP0833,21,Female,Bachelor's,Project Manager,0,Data Science,Nashik,3,456000,415100
+EMP0834,46,Male,Master's,Software Tester,10,HR,Hyderabad,3,551600,596400
+EMP0835,34,Female,Diploma,Database Administrator,8,Marketing,Chennai,3,441900,389700
+EMP0836,58,Male,Bachelor's,Software Developer,34,Finance,Hyderabad,3,1842900,2052600
+EMP0837,57,Other,Bachelor's,Software Developer,6,IT,Hyderabad,1,529700,603400
+EMP0838,31,Female,Bachelor's,ML Engineer,5,Finance,Pune,4,716900,737400
+EMP0839,56,Male,Diploma,Business Analyst,31,HR,Delhi,4,1170600,1197000
+EMP0840,33,Female,Bachelor's,Web Developer,2,HR,Bangalore,3,418200,452300
+EMP0841,23,Male,Master's,Data Analyst,1,Finance,Hyderabad,4,501100,516300
+EMP0842,53,Female,Bachelor's,Project Manager,21,Operations,Nagpur,4,796200,896400
+EMP0843,26,Male,Bachelor's,Database Administrator,5,HR,Hyderabad,3,476500,537300
+EMP0844,30,Female,Bachelor's,Software Tester,7,Data Science,Mumbai,3,598200,649100
+EMP0845,25,Female,Master's,Business Analyst,0,Data Science,Pune,2,501900,589500
+EMP0846,43,Female,Diploma,ML Engineer,19,HR,Delhi,2,877600,856900
+EMP0847,30,Female,Master's,Project Manager,0,HR,Mumbai,4,553000,613200
+EMP0848,22,Male,Bachelor's,Business Analyst,1,Operations,Delhi,4,412800,390400
+EMP0849,33,Male,Bachelor's,Project Manager,0,Data Science,Mumbai,5,701500,778600
+EMP0850,22,Male,12th,Data Analyst,1,HR,Mumbai,4,340600,410300
+EMP0851,40,Male,Diploma,Data Analyst,11,HR,Chennai,2,467200,519400
+EMP0852,21,Female,Bachelor's,Web Developer,0,Operations,Nashik,2,258200,313200
+EMP0853,57,Male,Bachelor's,Software Developer,26,Operations,Nashik,4,961700,995200
+EMP0854,29,Other,Master's,Data Scientist,7,Finance,Bangalore,3,952200,1037100
+EMP0855,37,Female,12th,Data Scientist,9,Operations,Pune,4,613300,643700
+EMP0856,29,Female,Bachelor's,Project Manager,0,IT,Nagpur,4,474600,527000
+EMP0857,31,Male,Bachelor's,Web Developer,10,Data Science,Nagpur,4,518600,542200
+EMP0858,35,Female,12th,Data Scientist,13,Finance,Nagpur,4,624400,628000
+EMP0859,44,Female,Diploma,ML Engineer,17,IT,Chennai,2,950600,1099400
+EMP0860,58,Male,Bachelor's,Data Scientist,19,HR,Mumbai,4,1121500,1314500
+EMP0861,55,Female,Bachelor's,HR Executive,15,HR,Nashik,4,448400,417400
+EMP0862,50,Female,Bachelor's,Software Tester,16,Finance,Pune,3,659400,634200
+EMP0863,51,Male,Bachelor's,Web Developer,15,Operations,Mumbai,4,687000,746300
+EMP0864,25,Male,Bachelor's,ML Engineer,2,HR,Delhi,3,600100,706200
+EMP0865,34,Male,12th,Business Analyst,7,Marketing,Nashik,5,317500,356100
+EMP0866,31,Male,Bachelor's,ML Engineer,7,Finance,Nashik,1,487000,582700
+EMP0867,29,Male,PhD,Software Developer,7,IT,Hyderabad,3,841100,1008700
+EMP0868,54,Male,Bachelor's,Business Analyst,28,Finance,Hyderabad,2,1125000,1275800
+EMP0869,32,Male,Bachelor's,Database Administrator,8,Data Science,Chennai,4,653300,704600
+EMP0870,55,Male,Bachelor's,Software Tester,25,Operations,Pune,2,777600,808300
+EMP0871,55,Female,Master's,Software Tester,30,Operations,Delhi,3,1256600,1376100
+EMP0872,21,Male,Master's,Software Tester,0,Finance,Pune,3,431500,445000
+EMP0873,42,Female,Bachelor's,Software Tester,11,HR,Pune,5,550900,567800
+EMP0874,49,Male,PhD,Project Manager,27,HR,Chennai,3,1663100,1401500
+EMP0875,28,Male,Diploma,Software Tester,3,Marketing,Chennai,2,300000,315900
+EMP0876,31,Male,12th,Software Tester,6,Marketing,Mumbai,4,390400,471800
+EMP0877,57,Male,Master's,Software Tester,16,Operations,Bangalore,3,810100,816800
+EMP0878,34,Male,Master's,Web Developer,8,Marketing,Chennai,5,579700,610700
+EMP0879,50,Female,Diploma,Project Manager,6,IT,Pune,2,591600,636200
+EMP0880,55,Male,Bachelor's,Data Analyst,11,Marketing,Hyderabad,4,643900,733200
+EMP0881,41,Female,12th,ML Engineer,6,IT,Bangalore,3,687800,686300
+EMP0882,57,Female,Bachelor's,ML Engineer,17,Marketing,Mumbai,2,1126800,1127700
+EMP0883,25,Male,Master's,Business Analyst,1,Operations,Bangalore,4,551300,585900
+EMP0884,39,Male,Bachelor's,Web Developer,11,Operations,Nagpur,3,465900,494500
+EMP0885,34,Female,Bachelor's,HR Executive,10,IT,Delhi,4,568300,587400
+EMP0886,46,Male,Bachelor's,ML Engineer,19,Finance,Bangalore,3,1199100,1327100
+EMP0887,24,Male,12th,Data Scientist,2,Operations,Pune,3,451900,533300
+EMP0888,45,Other,Bachelor's,HR Executive,1,Finance,Mumbai,3,365900,372900
+EMP0889,45,Male,Bachelor's,Software Tester,5,HR,Delhi,5,410200,432400
+EMP0890,38,Female,PhD,Software Tester,4,IT,Pune,3,670300,627100
+EMP0891,28,Other,Master's,Project Manager,1,Operations,Delhi,3,577600,718700
+EMP0892,59,Male,12th,HR Executive,15,Data Science,Hyderabad,3,527000,614500
+EMP0893,34,Male,Master's,Data Scientist,7,HR,Nagpur,3,553300,630100
+EMP0894,52,Male,Master's,Project Manager,24,Finance,Hyderabad,3,1502400,1626400
+EMP0895,58,Male,Master's,Business Analyst,31,Operations,Pune,5,1477500,1702000
+EMP0896,53,Male,Bachelor's,HR Executive,25,IT,Pune,3,906700,951300
+EMP0897,43,Female,Bachelor's,Web Developer,19,Marketing,Pune,4,723000,778500
+EMP0898,35,Male,Bachelor's,Software Tester,5,Data Science,Nashik,2,386000,414000
+EMP0899,53,Male,12th,Software Tester,30,Finance,Nagpur,4,841700,927800
+EMP0900,45,Other,Diploma,Software Developer,10,HR,Delhi,5,571200,630200
+EMP0901,37,Female,Diploma,Project Manager,9,IT,Chennai,2,619900,768700
+EMP0902,53,Female,Bachelor's,Data Analyst,11,Data Science,Pune,5,775700,943600
+EMP0903,22,Male,Master's,Data Analyst,0,IT,Pune,3,445000,524300
+EMP0904,34,Female,Bachelor's,Project Manager,11,Operations,Delhi,5,800500,893800
+EMP0905,59,Male,12th,Web Developer,5,Marketing,Chennai,4,338300,370600
+EMP0906,26,Male,PhD,Database Administrator,2,HR,Hyderabad,3,600000,641400
+EMP0907,26,Male,Master's,Project Manager,3,IT,Hyderabad,2,628000,686500
+EMP0908,23,Female,Master's,Web Developer,0,Finance,Pune,3,441900,464500
+EMP0909,27,Male,PhD,Business Analyst,6,Operations,Mumbai,2,680100,709400
+EMP0910,28,Male,Bachelor's,Software Tester,0,Operations,Nashik,2,238400,272500
+EMP0911,35,Male,PhD,Data Scientist,9,HR,Hyderabad,2,904000,969600
+EMP0912,49,Male,12th,Database Administrator,26,Operations,Mumbai,3,925100,1009000
+EMP0913,53,Female,Bachelor's,HR Executive,28,Finance,Nashik,4,767100,902000
+EMP0914,50,Female,Diploma,Database Administrator,15,IT,Pune,2,654000,729400
+EMP0915,59,Female,Diploma,Data Scientist,21,HR,Nagpur,2,745500,805700
+EMP0916,47,Male,Diploma,Software Developer,7,Operations,Bangalore,4,543100,584100
+EMP0917,56,Male,Bachelor's,Software Tester,19,Operations,Bangalore,2,749200,807100
+EMP0918,49,Male,Master's,Data Analyst,18,Finance,Pune,2,981600,1156600
+EMP0919,58,Male,Bachelor's,Web Developer,13,Marketing,Hyderabad,2,544500,689600
+EMP0920,53,Male,Diploma,Project Manager,10,Marketing,Mumbai,5,744900,820400
+EMP0921,57,Female,Master's,Project Manager,32,Operations,Nagpur,4,1613700,2027700
+EMP0922,47,Male,Bachelor's,Data Analyst,26,IT,Delhi,3,1221400,1520100
+EMP0923,53,Male,Bachelor's,Database Administrator,6,HR,Nashik,4,364200,414700
+EMP0924,24,Male,Bachelor's,Software Tester,1,Operations,Pune,3,360600,395200
+EMP0925,42,Male,Bachelor's,ML Engineer,16,Data Science,Nagpur,4,1057500,1272600
+EMP0926,22,Male,Bachelor's,Web Developer,1,HR,Chennai,4,330100,339000
+EMP0927,30,Other,Master's,Business Analyst,6,Marketing,Nagpur,4,492800,563100
+EMP0928,25,Female,Bachelor's,Data Scientist,0,Operations,Hyderabad,3,539700,591200
+EMP0929,30,Female,Bachelor's,Database Administrator,2,Finance,Chennai,1,418100,472500
+EMP0930,53,Male,Master's,HR Executive,19,Data Science,Nashik,3,792400,834500
+EMP0931,58,Male,Master's,Software Developer,33,Operations,Chennai,4,1773100,1895900
+EMP0932,33,Male,12th,Project Manager,0,IT,Nagpur,3,380100,378800
+EMP0933,51,Male,Diploma,Database Administrator,11,Data Science,Hyderabad,4,721200,769800
+EMP0934,56,Female,12th,Software Developer,29,Operations,Chennai,5,1086800,1400900
+EMP0935,44,Male,Bachelor's,Data Scientist,16,IT,Mumbai,2,1145500,1274400
+EMP0936,35,Male,Bachelor's,Project Manager,10,Data Science,Hyderabad,4,937700,967400
+EMP0937,49,Male,Diploma,Project Manager,9,IT,Mumbai,4,787900,858400
+EMP0938,28,Male,PhD,ML Engineer,2,IT,Mumbai,5,894000,1000600
+EMP0939,25,Female,Bachelor's,Database Administrator,3,Data Science,Chennai,5,551900,577600
+EMP0940,49,Male,Diploma,Software Tester,17,Data Science,Chennai,4,676900,720600
+EMP0941,24,Male,Bachelor's,Data Analyst,0,IT,Delhi,3,455200,478400
+EMP0942,32,Male,Bachelor's,Data Analyst,11,Marketing,Delhi,4,672600,646500
+EMP0943,22,Male,12th,Business Analyst,0,Data Science,Nagpur,2,292100,336500
+EMP0944,47,Female,Bachelor's,HR Executive,26,Operations,Hyderabad,4,904400,959900
+EMP0945,51,Female,Master's,Software Developer,29,HR,Delhi,5,1687700,1888900
+EMP0946,56,Female,Bachelor's,Database Administrator,35,Finance,Mumbai,3,1859800,2254600
+EMP0947,56,Female,Bachelor's,Web Developer,22,IT,Delhi,4,966300,1045000
+EMP0948,46,Male,Bachelor's,HR Executive,9,IT,Nashik,3,390800,463100
+EMP0949,47,Female,12th,ML Engineer,10,Finance,Nagpur,3,538800,697500
+EMP0950,25,Male,Diploma,Project Manager,2,Marketing,Hyderabad,3,473200,487500
+EMP0951,40,Male,Bachelor's,Software Tester,8,Finance,Hyderabad,4,490400,540900
+EMP0952,31,Female,Diploma,Database Administrator,1,Data Science,Bangalore,5,580200,696300
+EMP0953,30,Male,12th,HR Executive,3,Finance,Hyderabad,5,323900,352900
+EMP0954,58,Female,Master's,HR Executive,35,IT,Nagpur,2,1235900,1329500
+EMP0955,26,Male,PhD,Software Tester,0,Finance,Nashik,4,432200,497000
+EMP0956,28,Female,Master's,Business Analyst,7,HR,Hyderabad,4,563400,578900
+EMP0957,43,Female,Master's,Software Developer,7,Operations,Bangalore,3,691300,676600
+EMP0958,46,Female,Diploma,Software Developer,21,Data Science,Nagpur,2,848000,931400
+EMP0959,32,Female,PhD,HR Executive,11,Finance,Mumbai,3,786400,827000
+EMP0960,46,Female,Diploma,Data Scientist,20,IT,Pune,5,1262200,1478000
+EMP0961,33,Male,PhD,HR Executive,7,Operations,Pune,4,628700,635600
+EMP0962,38,Male,PhD,HR Executive,2,Data Science,Mumbai,4,789900,821200
+EMP0963,45,Male,Master's,Software Tester,17,IT,Delhi,3,988500,1081500
+EMP0964,53,Female,PhD,Project Manager,18,Marketing,Hyderabad,4,1315800,1423700
+EMP0965,32,Male,Bachelor's,Software Tester,5,HR,Chennai,1,345300,353700
+EMP0966,56,Female,Bachelor's,Database Administrator,15,Marketing,Pune,3,747600,853100
+EMP0967,24,Male,Bachelor's,HR Executive,3,HR,Delhi,4,349900,418800
+EMP0968,25,Male,Bachelor's,Software Developer,1,Finance,Pune,2,442000,494500
+EMP0969,57,Female,12th,Web Developer,11,Data Science,Mumbai,4,534100,598300
+EMP0970,28,Male,Bachelor's,Software Developer,4,Finance,Hyderabad,3,472400,501300
+EMP0971,48,Male,PhD,Data Analyst,9,HR,Hyderabad,4,728100,834900
+EMP0972,51,Male,Diploma,Business Analyst,6,HR,Delhi,3,387100,408600
+EMP0973,29,Female,Master's,ML Engineer,6,HR,Mumbai,3,732600,788500
+EMP0974,49,Female,Master's,Database Administrator,0,Operations,Delhi,2,457500,479800
+EMP0975,34,Male,Master's,Database Administrator,0,IT,Hyderabad,1,489000,573200
+EMP0976,42,Male,PhD,Business Analyst,3,Data Science,Chennai,5,767100,906300
+EMP0977,31,Male,Bachelor's,Web Developer,4,Finance,Hyderabad,3,448400,412300
+EMP0978,43,Female,PhD,ML Engineer,4,Finance,Nagpur,4,686900,713200
+EMP0979,21,Female,Master's,Project Manager,0,Marketing,Chennai,5,587300,686300
+EMP0980,57,Male,Diploma,HR Executive,23,HR,Delhi,3,620600,761800
+EMP0981,41,Male,Bachelor's,ML Engineer,6,HR,Nagpur,3,525500,498700
+EMP0982,46,Male,Master's,Web Developer,9,HR,Mumbai,4,650400,667400
+EMP0983,56,Female,Diploma,Data Scientist,16,Finance,Nashik,5,718000,780900
+EMP0984,43,Female,Bachelor's,Data Analyst,6,Marketing,Pune,5,506500,624700
+EMP0985,21,Male,Bachelor's,ML Engineer,0,IT,Nagpur,3,488400,455900
+EMP0986,35,Male,Diploma,ML Engineer,0,Operations,Pune,4,521500,565300
+EMP0987,41,Male,Bachelor's,Data Analyst,6,Data Science,Bangalore,2,576100,576000
+EMP0988,29,Female,Master's,HR Executive,7,IT,Mumbai,5,619200,676900
+EMP0989,29,Male,Bachelor's,ML Engineer,8,Finance,Nashik,5,696000,835500
+EMP0990,30,Female,12th,Data Analyst,2,Operations,Bangalore,2,344800,394500
+EMP0991,46,Female,12th,Data Analyst,3,Operations,Bangalore,3,369000,426300
+EMP0992,55,Male,Bachelor's,Data Analyst,27,Operations,Hyderabad,2,988000,956100
+EMP0993,45,Male,Master's,Software Tester,24,HR,Bangalore,3,1124000,1267000
+EMP0994,46,Male,Diploma,Web Developer,12,Data Science,Mumbai,4,673600,801300
+EMP0995,31,Female,Bachelor's,Software Tester,6,Finance,Nagpur,3,399000,456000
+EMP0996,58,Female,Diploma,Data Scientist,18,Finance,Mumbai,2,968600,1084300
+EMP0997,22,Female,Bachelor's,Project Manager,1,Operations,Nagpur,3,384900,408900
+EMP0998,27,Male,Master's,Software Tester,4,Finance,Bangalore,5,612400,725300
+EMP0999,38,Male,Master's,Software Tester,6,Data Science,Bangalore,4,707100,790900
+EMP1000,47,Female,12th,Web Developer,23,Data Science,Chennai,3,801100,937500
